@@ -1,12 +1,13 @@
 {
   "status": "PASS",
   "verify_file": "EvenInteriorCausalIntervals/Verify.lean",
-  "print_axioms_statements": 19,
+  "declarations_verified": 33,
+  "axioms_stdout_sha256": "a6f566675782015b4ea401702a6a4f8852a93b8342604b700afb5b37f73e795a",
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 82,
+      "line": 84,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
       "snippet": "-2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ≤ bdAction2 lt ∧",
@@ -21,7 +22,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 82,
+      "line": 84,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
       "snippet": "-2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ≤ bdAction2 lt ∧",
@@ -35,7 +36,36 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 39,
+      "line": 172,
+      "kind": "division_operator",
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "snippet": "(hMin : bdAction2 lt = -2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ∨",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 172,
+      "kind": "nat_truncating_sub",
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "snippet": "(hMin : bdAction2 lt = -2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ∨",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 41,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bdAction2",
       "snippet": "(n : ℤ) - 2 * (intervalCount lt 0 : ℤ) + 4 * (intervalCount lt 1 : ℤ) -",
@@ -46,7 +76,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 46,
+      "line": 48,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bdAction4",
       "snippet": "(n : ℤ) - (intervalCount lt 0 : ℤ) + 9 * (intervalCount lt 1 : ℤ) -",
@@ -57,7 +87,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 52,
+      "line": 54,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
       "snippet": "if i.val < (n - 2) / 2 then 0 else if i.val < (n - 2) / 2 + 2 then 1 else 2",
@@ -72,7 +102,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 52,
+      "line": 54,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
       "snippet": "if i.val < (n - 2) / 2 then 0 else if i.val < (n - 2) / 2 + 2 then 1 else 2",
@@ -86,7 +116,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 94,
+      "line": 96,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
       "snippet": "intervalCount (bottleneckLt n) 0 + intervalCount (bottleneckLt n) 2 = n * n / 4 + n - 3 ∧",
@@ -101,7 +131,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 94,
+      "line": 96,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
       "snippet": "intervalCount (bottleneckLt n) 0 + intervalCount (bottleneckLt n) 2 = n * n / 4 + n - 3 ∧",
@@ -115,7 +145,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 74,
+      "line": 76,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
       "snippet": "intervalCount lt 0 + intervalCount lt 2 ≤ n * n / 4 + n - 3",
@@ -130,7 +160,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 74,
+      "line": 76,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
       "snippet": "intervalCount lt 0 + intervalCount lt 2 ≤ n * n / 4 + n - 3",
@@ -144,7 +174,36 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 117,
+      "line": 160,
+      "kind": "division_operator",
+      "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+      "snippet": "(hEq : intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 160,
+      "kind": "nat_truncating_sub",
+      "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+      "snippet": "(hEq : intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 119,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
       "snippet": "n * n / 4 + n - 3 ∧",
@@ -159,7 +218,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 108,
+      "line": 110,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
       "snippet": "intervalCount (fourLayerLt n a) 0 = 2 * (n - 2) ∧",
@@ -173,7 +232,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 127,
+      "line": 129,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.n4_le_mantel_shift",
       "snippet": "intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4",
@@ -188,7 +247,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 127,
+      "line": 129,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.n4_le_mantel_shift",
       "snippet": "intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4",
@@ -202,7 +261,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 139,
+      "line": 141,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
       "snippet": "IsCausalSet lt ∧ 2 * 2 / 4 + 2 - 3 < intervalCount lt 0 + intervalCount lt 2",
@@ -217,7 +276,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 139,
+      "line": 141,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
       "snippet": "IsCausalSet lt ∧ 2 * 2 / 4 + 2 - 3 < intervalCount lt 0 + intervalCount lt 2",
@@ -231,7 +290,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 149,
+      "line": 151,
       "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
       "snippet": "3 * 3 / 4 + 3 - 3 < intervalCount cyc 0 + intervalCount cyc 2",
@@ -246,7 +305,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 149,
+      "line": 151,
       "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
       "snippet": "3 * 3 / 4 + 3 - 3 < intervalCount cyc 0 + intervalCount cyc 2",
@@ -265,332 +324,17 @@
     "schema_version": 2,
     "strict": true,
     "kernel_bound": true,
-    "total_claims": 8,
-    "exact_lean_claims": 8,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
     "lean_coverage_pct": 100.0,
     "counts_by_fidelity": {
-      "exact": 8,
+      "exact": 11,
       "weaker": 0,
       "different": 0,
       "unformalized": 0
     },
     "errors": []
   },
-  "target": "EvenInteriorCausalIntervals",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "EvenInteriorCausalIntervals/Sanity.lean",
-  "source_files": 7,
-  "sources_sha256": "79320394832b55c72af643089a2395ad7f8471472f140df589328e973728d5d9",
-  "per_file_sha256": {
-    "EvenInteriorCausalIntervals.lean": "3873734f9bad5b35e40901a103d6ecfc8cf2ad2ba0e6a21a0b99fd9c5aa456a8",
-    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
-    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
-    "EvenInteriorCausalIntervals/Sanity.lean": "95864da66bd8b0df0499d48852b3b1d017594ecdc133737dfca2b72c767f036a",
-    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "ede577c3fb3d1a932281a83e3413e5ee0cc69d9a336520f781aba3bf3c3df621",
-    "EvenInteriorCausalIntervals/Verify.lean": "1d53de56b4c577d38fd64fb4b6d0665c75cd74bdadce7233768f6d423fe92a66"
-  },
-  "inputs_sha256": {
-    "EvenInteriorCausalIntervals/Verify.lean": "1d53de56b4c577d38fd64fb4b6d0665c75cd74bdadce7233768f6d423fe92a66",
-    "EvenInteriorCausalIntervals.lean": "3873734f9bad5b35e40901a103d6ecfc8cf2ad2ba0e6a21a0b99fd9c5aa456a8",
-    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
-    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
-    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "ede577c3fb3d1a932281a83e3413e5ee0cc69d9a336520f781aba3bf3c3df621",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf"
-  },
-  "per_file_code_signatures": {
-    "EvenInteriorCausalIntervals.lean": {
-      "code_sha256": "c9ed86ffd63d8599e4a11941ca5016105b84dde067dff538bde33335af4822bb",
-      "code_lines": 5,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Defs.lean": {
-      "code_sha256": "d6d686c40a23af1ec86f35cafebfb7255898968ea24edb951f13c9150ab0f332",
-      "code_lines": 27,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Main.lean": {
-      "code_sha256": "450054d2801d3aa97ec2f02c3123e708de02c40d74283d420f52c429cfc4ebd8",
-      "code_lines": 23,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Sanity.lean": {
-      "code_sha256": "18e9a3be62fd13bb9cdd820ca084beec4fe96ebce78b5ae3090a838842d2a676",
-      "code_lines": 68,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          49,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Sharpness.lean": {
-      "code_sha256": "db2cfcc3464853776aa1a96fc97509357d9ef16ebe169cd263e506d82fd71d75",
-      "code_lines": 925,
-      "doc_slots": [
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          269,
-          false,
-          "mod_doc"
-        ],
-        [
-          298,
-          false,
-          "decl_doc"
-        ],
-        [
-          430,
-          false,
-          "decl_doc"
-        ],
-        [
-          448,
-          false,
-          "decl_doc"
-        ],
-        [
-          485,
-          false,
-          "mod_doc"
-        ],
-        [
-          485,
-          false,
-          "decl_doc"
-        ],
-        [
-          613,
-          false,
-          "decl_doc"
-        ],
-        [
-          812,
-          false,
-          "decl_doc"
-        ],
-        [
-          834,
-          false,
-          "mod_doc"
-        ],
-        [
-          834,
-          false,
-          "decl_doc"
-        ],
-        [
-          901,
-          false,
-          "decl_doc"
-        ],
-        [
-          911,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": {
-      "code_sha256": "56d55ffac5fe493ef630b7818e87854f5533eb0fa47fa0cf5b45b180fa635018",
-      "code_lines": 553,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          241,
-          false,
-          "decl_doc"
-        ],
-        [
-          292,
-          false,
-          "decl_doc"
-        ],
-        [
-          310,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ],
-        [
-          486,
-          false,
-          "decl_doc"
-        ],
-        [
-          536,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Verify.lean": {
-      "code_sha256": "cf977fa524ca231c4b51458191c697b3d28d5c19c24ede241e50a271e777a366",
-      "code_lines": 21,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf",
-    "lakefile.toml": "62b24387b236a7a129ca370688f0809b389ad6cebc442c16ef62c09237fdeb53"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_neg",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_pos",
-      "EvenInteriorCausalIntervals.Sanity.bdAction4_neg",
-      "EvenInteriorCausalIntervals.Sanity.isCausalSet_neg",
-      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_pos",
-      "EvenInteriorCausalIntervals.Sanity.intervalCount_neg",
-      "EvenInteriorCausalIntervals.Sanity.bdAction2_pos",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_neg",
-      "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_pos",
-      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.isCausalSet_pos",
-      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_pos",
-      "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bdAction4_pos",
-      "EvenInteriorCausalIntervals.Sanity.intervalCount_pos",
-      "EvenInteriorCausalIntervals.Sanity.bdAction2_neg",
-      "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_pos",
-      "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_neg",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_neg"
-    ],
-    "nonvacuous_witnesses": 6,
-    "positive_tests": 9,
-    "negative_tests": 9,
-    "errors": []
-  },
-  "declarations_verified": 19,
-  "axioms_stdout_sha256": "0a8395d30e206660b575bd1d9e184aafbb2910aff8f1f7c5f1135f31290328e0",
-  "axioms_out": "EvenInteriorCausalIntervals/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -611,14 +355,28 @@
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": "have lt := fun x y => (x.val.decLt y.val).decide (instLTNat.lt x.val y.val); And (EvenInteriorCausalIntervals.IsCausalSet lt)   (instLTNat.lt (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul 2 2) 4) 2) 3)     (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount lt 0) (EvenInteriorCausalIntervals.intervalCount lt 2)))",
       "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "have cyc := fun x y =>   ((((instDecidableEqNat x.val 0).decide (Eq x.val 0)).and ((instDecidableEqNat y.val 1).decide (Eq y.val 1))).or         (((instDecidableEqNat x.val 1).decide (Eq x.val 1)).and ((instDecidableEqNat y.val 2).decide (Eq y.val 2)))).or     (((instDecidableEqNat x.val 2).decide (Eq x.val 2)).and ((instDecidableEqNat y.val 0).decide (Eq y.val 0))); And (∀ (x : Fin 3), Eq (cyc x x) Bool.false)   (And (∀ (x y : Fin 3), Eq (cyc x y) Bool.true → Eq (cyc y x) Bool.false)     (instLTNat.lt (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul 3 3) 4) 3) 3)       (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount cyc 0)         (EvenInteriorCausalIntervals.intervalCount cyc 2))))",
       "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven": "∀ (n a : Nat),   instLENat.le 1 a →     instLENat.le (instHAdd.hAdd a 5) n →       And (EvenInteriorCausalIntervals.IsCausalSet (EvenInteriorCausalIntervals.fourLayerLt n a))         (And           (Eq (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 0)             (instHMul.hMul 2 (instHSub.hSub n 2)))           (And (Eq (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 1) 0)             (And               (Eq (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 2)                 (instHMul.hMul 2 (instHSub.hSub n 4)))               (And (Eq (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 3) 0)                 (And                   (Eq (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 4)                     (instHMul.hMul a (instHSub.hSub (instHSub.hSub n 4) a)))                   (And                     (Eq                       (instHAdd.hAdd                         (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 0)                         (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a) 2))                       (instHSub.hSub (instHMul.hMul 4 n) 12))                     (And                       (Eq (EvenInteriorCausalIntervals.bdAction2 (EvenInteriorCausalIntervals.fourLayerLt n a))                         (instHSub.hSub 24 (instHMul.hMul 7 n.cast)))                       (And                         (Eq (EvenInteriorCausalIntervals.bdAction4 (EvenInteriorCausalIntervals.fourLayerLt n a))                           (instHSub.hSub 132 (instHMul.hMul 33 n.cast)))                         (Iff                           (And                             (Eq                               (instHAdd.hAdd                                 (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a)                                   0)                                 (EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.fourLayerLt n a)                                   2))                               (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul n n) 4) n) 3))                             (And                               (Eq (EvenInteriorCausalIntervals.bdAction2 (EvenInteriorCausalIntervals.fourLayerLt n a))                                 (instHAdd.hAdd                                   (instHSub.hSub                                     (instHMul.hMul (-2)                                       (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                                     (instHMul.hMul 3 n.cast))                                   8))                               (Eq (EvenInteriorCausalIntervals.bdAction4 (EvenInteriorCausalIntervals.fourLayerLt n a))                                 (instHAdd.hAdd                                   (instHSub.hSub                                     (instHMul.hMul (-16)                                       (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                                     n.cast)                                   4))))                           (Or (Eq n 6) (Eq n 7)))))))))))",
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": "∀ (n : Nat),   instLENat.le 8 n →     ∀ (lt : Fin n → Fin n → Bool),       EvenInteriorCausalIntervals.IsCausalSet lt →         Eq             (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount lt 0)               (EvenInteriorCausalIntervals.intervalCount lt 2))             (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul n n) 4) n) 3) →           Exists fun e =>             Or               (∀ (x y : Fin n),                 Eq (lt (EquivLike.toFunLike.coe e x) (EquivLike.toFunLike.coe e y))                   (EvenInteriorCausalIntervals.bottleneckLt n x y))               (∀ (x y : Fin n),                 Eq (lt (EquivLike.toFunLike.coe e x) (EquivLike.toFunLike.coe e y))                   (EvenInteriorCausalIntervals.bottleneckLt n y x))",
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": "∀ (n : Nat),   instLENat.le 8 n →     ∀ (lt : Fin n → Fin n → Bool),       EvenInteriorCausalIntervals.IsCausalSet lt →         Or             (Eq (EvenInteriorCausalIntervals.bdAction2 lt)               (instHAdd.hAdd                 (instHSub.hSub                   (instHMul.hMul (-2) (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                   (instHMul.hMul 3 n.cast))                 8))             (Eq (EvenInteriorCausalIntervals.bdAction4 lt)               (instHAdd.hAdd                 (instHSub.hSub                   (instHMul.hMul (-16) (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                   n.cast)                 4)) →           Exists fun e =>             Or               (∀ (x y : Fin n),                 Eq (lt (EquivLike.toFunLike.coe e x) (EquivLike.toFunLike.coe e y))                   (EvenInteriorCausalIntervals.bottleneckLt n x y))               (∀ (x y : Fin n),                 Eq (lt (EquivLike.toFunLike.coe e x) (EquivLike.toFunLike.coe e y))                   (EvenInteriorCausalIntervals.bottleneckLt n y x))",
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": "∀ (n : Nat),   instLENat.le 3 n →     Iff       (Exists fun e =>         ∀ (x y : Fin n),           Eq (EvenInteriorCausalIntervals.bottleneckLt n (EquivLike.toFunLike.coe e x) (EquivLike.toFunLike.coe e y))             (EvenInteriorCausalIntervals.bottleneckLt n y x))       (Even n)",
       "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima_of_even_interior_bound": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (lt : Fin n → Fin n → Bool),       EvenInteriorCausalIntervals.IsCausalSet lt →         instLENat.le             (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount lt 0)               (EvenInteriorCausalIntervals.intervalCount lt 2))             (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul n n) 4) n) 3) →           And             (Int.instLEInt.le               (instHAdd.hAdd                 (instHSub.hSub                   (instHMul.hMul (-2) (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                   (instHMul.hMul 3 n.cast))                 8)               (EvenInteriorCausalIntervals.bdAction2 lt))             (Int.instLEInt.le               (instHAdd.hAdd                 (instHSub.hSub                   (instHMul.hMul (-16) (instHDiv.hDiv (instHMul.hMul (instHSub.hSub n 2) (instHSub.hSub n 2)) 4).cast)                   n.cast)                 4)               (EvenInteriorCausalIntervals.bdAction4 lt))",
+      "EvenInteriorCausalIntervals.Internal.even_interior_bound_step": "∀ (k : Nat),   instLENat.le 4 k →     Eq       (instHAdd.hAdd (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul k k) 4) k) 3)         (instHDiv.hDiv (instHAdd.hAdd k 3) 2))       (instHSub.hSub         (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul (instHAdd.hAdd k 1) (instHAdd.hAdd k 1)) 4) (instHAdd.hAdd k 1)) 3)",
+      "EvenInteriorCausalIntervals.Internal.two_color_k4_free_ordered_edges_le": "∀ {α : Type u_1} [DecidableEq α] (e0 e2 : α → α → Bool),   (∀ (x : α), Eq (e0 x x) Bool.false) →     (∀ (x : α), Eq (e2 x x) Bool.false) →       (∀ (x y : α), Eq (e0 x y) (e0 y x)) →         (∀ (x y : α), Eq (e2 x y) (e2 y x)) →           (∀ (x y z : α), Eq (e0 x y) Bool.true → Eq (e0 y z) Bool.true → Eq (e0 x z) Bool.false) →             (∀ (S : Finset α) (x y : α),                 Eq (e2 x y) Bool.true →                   instLENat.le                     (Finset.filter (fun z => Eq (((e0 x z).or (e2 x z)).and ((e0 y z).or (e2 y z))) Bool.true) S).card                     2) →               (∀ (a b c d : α),                   Ne a b →                     Ne a c →                       Ne a d →                         Ne b c →                           Ne b d →                             Ne c d →                               Eq ((e0 a b).or (e2 a b)) Bool.true →                                 Eq ((e0 a c).or (e2 a c)) Bool.true →                                   Eq ((e0 a d).or (e2 a d)) Bool.true →                                     Eq ((e0 b c).or (e2 b c)) Bool.true →                                       Eq ((e0 b d).or (e2 b d)) Bool.true → Eq ((e0 c d).or (e2 c d)) Bool.false) →                 ∀ (k : Nat),                   instLENat.le 4 k →                     ∀ (S : Finset α),                       Eq S.card k →                         instLENat.le                           (Finset.filter (fun p => Eq ((e0 p.fst p.snd).or (e2 p.fst p.snd)) Bool.true)                               (Finset.instSProd.sprod S S)).card                           (instHMul.hMul 2 (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul k k) 4) k) 3))",
+      "EvenInteriorCausalIntervals.Internal.causalAdj0": "{n : Nat} → (Fin n → Fin n → Bool) → Fin n → Fin n → Bool",
+      "EvenInteriorCausalIntervals.Internal.causalAdj2": "{n : Nat} → (Fin n → Fin n → Bool) → Fin n → Fin n → Bool",
+      "EvenInteriorCausalIntervals.Internal.causal_lt_asym": "∀ {n : Nat} {lt : Fin n → Fin n → Bool},   EvenInteriorCausalIntervals.IsCausalSet lt → ∀ {x y : Fin n}, Eq (lt x y) Bool.true → Eq (lt y x) Bool.false",
+      "EvenInteriorCausalIntervals.Internal.causal_openIntervalCard_ge_one": "∀ {n : Nat} {lt : Fin n → Fin n → Bool} {a b c : Fin n},   Eq (lt a b) Bool.true → Eq (lt b c) Bool.true → instLENat.le 1 (EvenInteriorCausalIntervals.openIntervalCard lt a c)",
+      "EvenInteriorCausalIntervals.Internal.causalAdj0_triangle_free": "∀ {n : Nat} {lt : Fin n → Fin n → Bool},   EvenInteriorCausalIntervals.IsCausalSet lt →     ∀ (x y z : Fin n),       Eq (EvenInteriorCausalIntervals.Internal.causalAdj0 lt x y) Bool.true →         Eq (EvenInteriorCausalIntervals.Internal.causalAdj0 lt y z) Bool.true →           Eq (EvenInteriorCausalIntervals.Internal.causalAdj0 lt x z) Bool.false",
+      "EvenInteriorCausalIntervals.Internal.causalAdj2_common_nbr_between": "∀ {n : Nat} {lt : Fin n → Fin n → Bool},   EvenInteriorCausalIntervals.IsCausalSet lt →     ∀ {u v z : Fin n},       Eq (lt u v) Bool.true →         Eq (EvenInteriorCausalIntervals.openIntervalCard lt u v) 2 →           Eq               ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt u z).or                 (EvenInteriorCausalIntervals.Internal.causalAdj2 lt u z))               Bool.true →             Eq                 ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt v z).or                   (EvenInteriorCausalIntervals.Internal.causalAdj2 lt v z))                 Bool.true →               And (Eq (lt u z) Bool.true) (Eq (lt z v) Bool.true)",
+      "EvenInteriorCausalIntervals.Internal.causalAdj2_common_nbrs_le_two": "∀ {n : Nat} {lt : Fin n → Fin n → Bool},   EvenInteriorCausalIntervals.IsCausalSet lt →     ∀ (S : Finset (Fin n)) (x y : Fin n),       Eq (EvenInteriorCausalIntervals.Internal.causalAdj2 lt x y) Bool.true →         instLENat.le           (Finset.filter               (fun z =>                 Eq                   (((EvenInteriorCausalIntervals.Internal.causalAdj0 lt x z).or                         (EvenInteriorCausalIntervals.Internal.causalAdj2 lt x z)).and                     ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt y z).or                       (EvenInteriorCausalIntervals.Internal.causalAdj2 lt y z)))                   Bool.true)               S).card           2",
+      "EvenInteriorCausalIntervals.Internal.causalAdj02_k4_free": "∀ {n : Nat} {lt : Fin n → Fin n → Bool},   EvenInteriorCausalIntervals.IsCausalSet lt →     ∀ (a b c d : Fin n),       Ne a b →         Ne a c →           Ne a d →             Ne b c →               Ne b d →                 Ne c d →                   Eq                       ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt a b).or                         (EvenInteriorCausalIntervals.Internal.causalAdj2 lt a b))                       Bool.true →                     Eq                         ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt a c).or                           (EvenInteriorCausalIntervals.Internal.causalAdj2 lt a c))                         Bool.true →                       Eq                           ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt a d).or                             (EvenInteriorCausalIntervals.Internal.causalAdj2 lt a d))                           Bool.true →                         Eq                             ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt b c).or                               (EvenInteriorCausalIntervals.Internal.causalAdj2 lt b c))                             Bool.true →                           Eq                               ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt b d).or                                 (EvenInteriorCausalIntervals.Internal.causalAdj2 lt b d))                               Bool.true →                             Eq                               ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt c d).or                                 (EvenInteriorCausalIntervals.Internal.causalAdj2 lt c d))                               Bool.false",
+      "EvenInteriorCausalIntervals.Internal.causal_ordered_edges_02_eq": "∀ {n : Nat} (lt : Fin n → Fin n → Bool),   EvenInteriorCausalIntervals.IsCausalSet lt →     Eq       (Finset.filter           (fun p =>             Eq               ((EvenInteriorCausalIntervals.Internal.causalAdj0 lt p.fst p.snd).or                 (EvenInteriorCausalIntervals.Internal.causalAdj2 lt p.fst p.snd))               Bool.true)           (Finset.instSProd.sprod Finset.univ Finset.univ)).card       (instHMul.hMul 2         (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount lt 0)           (EvenInteriorCausalIntervals.intervalCount lt 2)))",
       "EvenInteriorCausalIntervals.Internal.even_interior_causal_intervals_ge4": "∀ (n : Nat),   instLENat.le 4 n →     ∀ (lt : Fin n → Fin n → Bool),       EvenInteriorCausalIntervals.IsCausalSet lt →         instLENat.le           (instHAdd.hAdd (EvenInteriorCausalIntervals.intervalCount lt 0)             (EvenInteriorCausalIntervals.intervalCount lt 2))           (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul n n) 4) n) 3)"
     },
-    "verify_axiom_queries_count": 19,
+    "verify_axiom_queries_count": 33,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 17,
-    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_checked": 20,
+    "spec_comparator_theorems_checked": 11,
     "spec_comparator_definitions_checked": 9,
     "spec_mismatches": []
   },
@@ -634,7 +392,10 @@
       "EvenInteriorCausalIntervals.n4_le_mantel_shift": "∀ (n : ℕ), 2 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4",
       "EvenInteriorCausalIntervals.even_interior_n3": "∀ (lt : Fin 3 → Fin 3 → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 ≤ 2",
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": "have lt := fun (x y : Fin 2) => decide (↑x < ↑y);\nEvenInteriorCausalIntervals.IsCausalSet lt ∧ 2 * 2 / 4 + 2 - 3 < EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2",
-      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "have cyc := fun (x y : Fin 3) => decide (↑x = 0) && decide (↑y = 1) || decide (↑x = 1) && decide (↑y = 2) || decide (↑x = 2) && decide (↑y = 0);\n(∀ (x : Fin 3), cyc x x = false) ∧ (∀ (x y : Fin 3), cyc x y = true → cyc y x = false) ∧ 3 * 3 / 4 + 3 - 3 < EvenInteriorCausalIntervals.intervalCount cyc 0 + EvenInteriorCausalIntervals.intervalCount cyc 2"
+      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "have cyc := fun (x y : Fin 3) => decide (↑x = 0) && decide (↑y = 1) || decide (↑x = 1) && decide (↑y = 2) || decide (↑x = 2) && decide (↑y = 0);\n(∀ (x : Fin 3), cyc x x = false) ∧ (∀ (x y : Fin 3), cyc x y = true → cyc y x = false) ∧ 3 * 3 / 4 + 3 - 3 < EvenInteriorCausalIntervals.intervalCount cyc 0 + EvenInteriorCausalIntervals.intervalCount cyc 2",
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 = n * n / 4 + n - 3 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x",
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.bdAction2 lt = -2 * ↑((n - 2) * (n - 2) / 4) - 3 * ↑n + 8 ∨ EvenInteriorCausalIntervals.bdAction4 lt = -16 * ↑((n - 2) * (n - 2) / 4) - ↑n + 4 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x",
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": "∀ (n : ℕ), 3 ≤ n → ((∃ (e : Equiv.Perm (Fin n)), ∀ (x y : Fin n), EvenInteriorCausalIntervals.bottleneckLt n (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x) ↔ Even n)"
     },
     "statement_sha256": {
       "EvenInteriorCausalIntervals.even_interior_causal_intervals_le": "212ffdace7f9b48828e5356dc7d26cb568a42bc23684453391ef414769417340",
@@ -644,7 +405,10 @@
       "EvenInteriorCausalIntervals.n4_le_mantel_shift": "e4bf8298e533ecd4e0658978c0a31efa6450e437cfb7aa28206b070cb74c2727",
       "EvenInteriorCausalIntervals.even_interior_n3": "6fef6f9c235d6c73d1ab513f6ba6b4143eee5e2164ad906496b4e3fdcc6d463c",
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": "266ebb6bffffc2afcf36276188c46540f70b566e598bb0a567ef0d35a097a237",
-      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "82dbf367921ba62750244927223ef7f048874e069227778715825fbfe8094174"
+      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "82dbf367921ba62750244927223ef7f048874e069227778715825fbfe8094174",
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": "8d07e847884cc1ac5b3397d12df55ca5bfa22ce088b8b881dbf994da8591590b",
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": "ef54fbf4ac3dc874c2f3b4d1685f9d5a6136c95f576e5a21e22af0120bfcac20",
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": "53e978da080268213a9d3f2c2e5526da9959964611f0c0c21daba3ca674b7014"
     },
     "binders": {
       "EvenInteriorCausalIntervals.even_interior_causal_intervals_le": 4,
@@ -654,7 +418,10 @@
       "EvenInteriorCausalIntervals.n4_le_mantel_shift": 4,
       "EvenInteriorCausalIntervals.even_interior_n3": 2,
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": 0,
-      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": 0
+      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": 0,
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": 5,
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": 5,
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": 2
     },
     "witness_coverage": {
       "EvenInteriorCausalIntervals.even_interior_causal_intervals_le": "required",
@@ -664,7 +431,10 @@
       "EvenInteriorCausalIntervals.n4_le_mantel_shift": "required",
       "EvenInteriorCausalIntervals.even_interior_n3": "required",
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": "inapplicable",
-      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "inapplicable"
+      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "inapplicable",
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": "required",
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": "required",
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": "required"
     },
     "nonvacuity": {
       "EvenInteriorCausalIntervals.even_interior_causal_intervals_le": "∃ (n : ℕ) (_ : 3 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt), True",
@@ -674,14 +444,25 @@
       "EvenInteriorCausalIntervals.n4_le_mantel_shift": "∃ (n : ℕ) (_ : 2 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt), True",
       "EvenInteriorCausalIntervals.even_interior_n3": "∃ (lt : Fin 3 → Fin 3 → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt), True",
       "EvenInteriorCausalIntervals.strict_necessity_n_ge_3": "True",
-      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "True"
+      "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3": "True",
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": "∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt) (_ : EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 = n * n / 4 + n - 3), True",
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": "∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt) (_ : EvenInteriorCausalIntervals.bdAction2 lt = -2 * ↑((n - 2) * (n - 2) / 4) - 3 * ↑n + 8 ∨ EvenInteriorCausalIntervals.bdAction4 lt = -16 * ↑((n - 2) * (n - 2) / 4) - ↑n + 4), True",
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": "∃ (n : ℕ) (_ : 3 ≤ n), True"
     },
     "witnesses": {
       "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima": [
         "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
         "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous"
       ],
+      "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8": [
+        "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous"
+      ],
+      "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even": [
+        "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+        "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous"
+      ],
       "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n": [
+        "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
         "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous"
       ],
       "EvenInteriorCausalIntervals.even_interior_causal_intervals_le": [
@@ -690,6 +471,9 @@
       ],
       "EvenInteriorCausalIntervals.even_interior_n3": [
         "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous"
+      ],
+      "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8": [
+        "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous"
       ],
       "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven": [
         "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous"
@@ -748,6 +532,27 @@
         "file": "Challenge",
         "line": null,
         "kind": "division_operator",
+        "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
         "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
         "details": [
           "HDiv.hDiv",
@@ -802,6 +607,27 @@
         "line": null,
         "kind": "nat_truncating_sub",
         "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
         "details": [
           "HSub.hSub at Nat"
         ],
@@ -904,6 +730,22 @@
         ],
         "name": "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_neg",
         "statement": "EvenInteriorCausalIntervals.bottleneckLayer 4 ⟨0, EvenInteriorCausalIntervals.Sanity.openIntervalCard_pos._proof_1⟩ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EvenInteriorCausalIntervals.IsCausalSet",
+          "EvenInteriorCausalIntervals.bdAction2",
+          "EvenInteriorCausalIntervals.bdAction4"
+        ],
+        "name": "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt) (_ : EvenInteriorCausalIntervals.bdAction2 lt = -2 * ↑((n - 2) * (n - 2) / 4) - 3 * ↑n + 8 ∨ EvenInteriorCausalIntervals.bdAction4 lt = -16 * ↑((n - 2) * (n - 2) / 4) - ↑n + 4), True"
       },
       {
         "axioms": [],
@@ -1035,6 +877,14 @@
         "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt), True"
       },
       {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+      },
+      {
         "axioms": [
           "propext",
           "Classical.choice",
@@ -1105,6 +955,21 @@
         ],
         "name": "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
         "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EvenInteriorCausalIntervals.IsCausalSet",
+          "EvenInteriorCausalIntervals.intervalCount"
+        ],
+        "name": "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : EvenInteriorCausalIntervals.IsCausalSet lt) (_ : EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 = n * n / 4 + n - 3), True"
       },
       {
         "axioms": [
@@ -1234,5 +1099,406 @@
         "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg"
       ]
     }
+  },
+  "target": "EvenInteriorCausalIntervals",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "EvenInteriorCausalIntervals/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "1e64942e0ffe86870d7203a1f3b72250c4a40a1c77a89c34735156c335fa427a",
+  "per_file_sha256": {
+    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
+    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
+    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
+    "EvenInteriorCausalIntervals/Sanity.lean": "dd748a83439b102210377c42baf3e965c42f033eb28c11f809c99276b1717397",
+    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
+    "EvenInteriorCausalIntervals/Uniqueness.lean": "f39a133087c8351db169beb4b4fef4d38f60c3f768d8d5783fe4c32b42cfbb85",
+    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20"
+  },
+  "inputs_sha256": {
+    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20",
+    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
+    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
+    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
+    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
+    "EvenInteriorCausalIntervals/Uniqueness.lean": "f39a133087c8351db169beb4b4fef4d38f60c3f768d8d5783fe4c32b42cfbb85",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf"
+  },
+  "per_file_code_signatures": {
+    "EvenInteriorCausalIntervals.lean": {
+      "code_sha256": "e603e4d8485ecd972fac479dcd09a03978e5c9330b9e92e4219464a9a43d0ac6",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Defs.lean": {
+      "code_sha256": "d6d686c40a23af1ec86f35cafebfb7255898968ea24edb951f13c9150ab0f332",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Main.lean": {
+      "code_sha256": "450054d2801d3aa97ec2f02c3123e708de02c40d74283d420f52c429cfc4ebd8",
+      "code_lines": 23,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Sanity.lean": {
+      "code_sha256": "7d7f500c721655ed588e42b61b46d28699f7b06ca93496490a77694c96d3adfd",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Sharpness.lean": {
+      "code_sha256": "db2cfcc3464853776aa1a96fc97509357d9ef16ebe169cd263e506d82fd71d75",
+      "code_lines": 925,
+      "doc_slots": [
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "mod_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "decl_doc"
+        ],
+        [
+          448,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "mod_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          812,
+          false,
+          "decl_doc"
+        ],
+        [
+          834,
+          false,
+          "mod_doc"
+        ],
+        [
+          834,
+          false,
+          "decl_doc"
+        ],
+        [
+          901,
+          false,
+          "decl_doc"
+        ],
+        [
+          911,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": {
+      "code_sha256": "dcacf12eadf02a8975460abedf7797051c21153a20dab5b6a1285c95ad98a57b",
+      "code_lines": 589,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          522,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Uniqueness.lean": {
+      "code_sha256": "38315739a04ab6831ab2a11df33e75923ae4d9fe85536cbe81e22876f28a4858",
+      "code_lines": 1613,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          731,
+          false,
+          "decl_doc"
+        ],
+        [
+          788,
+          false,
+          "decl_doc"
+        ],
+        [
+          905,
+          false,
+          "decl_doc"
+        ],
+        [
+          1115,
+          false,
+          "decl_doc"
+        ],
+        [
+          1147,
+          false,
+          "decl_doc"
+        ],
+        [
+          1298,
+          false,
+          "decl_doc"
+        ],
+        [
+          1463,
+          false,
+          "decl_doc"
+        ],
+        [
+          1498,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Verify.lean": {
+      "code_sha256": "643fd9faa127b9adba181fbbaa458d01e9b2a9b5ebba5951d195ec90711a155f",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf",
+    "lakefile.toml": "62b24387b236a7a129ca370688f0809b389ad6cebc442c16ef62c09237fdeb53"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_neg",
+      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_pos",
+      "EvenInteriorCausalIntervals.Sanity.bdAction4_neg",
+      "EvenInteriorCausalIntervals.Sanity.isCausalSet_neg",
+      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_pos",
+      "EvenInteriorCausalIntervals.Sanity.intervalCount_neg",
+      "EvenInteriorCausalIntervals.Sanity.bdAction2_pos",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_neg",
+      "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_pos",
+      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.isCausalSet_pos",
+      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_pos",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bdAction4_pos",
+      "EvenInteriorCausalIntervals.Sanity.intervalCount_pos",
+      "EvenInteriorCausalIntervals.Sanity.bdAction2_neg",
+      "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_pos",
+      "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_neg",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_neg"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 9,
+    "negative_tests": 9,
+    "errors": []
   }
 }

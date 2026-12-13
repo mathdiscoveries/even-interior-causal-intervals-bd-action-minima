@@ -23,7 +23,37 @@
 'EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EvenInteriorCausalIntervals.bd2_and_bd4_action_minima_of_even_interior_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.even_interior_bound_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.two_color_k4_free_ordered_edges_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causal_lt_asym' depends on axioms: [propext]
+'EvenInteriorCausalIntervals.Internal.causal_openIntervalCard_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj0_triangle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj2_common_nbr_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj2_common_nbrs_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causalAdj02_k4_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.Internal.causal_ordered_edges_02_eq' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'EvenInteriorCausalIntervals.Internal.even_interior_causal_intervals_ge4' depends on axioms: [propext,

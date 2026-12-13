@@ -5,8 +5,10 @@ Authors: Tyler B. Hughes
 -/
 module
 
+public import Mathlib.Algebra.Ring.Parity
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Logic.Equiv.Defs
 
 @[expose] public section
 
@@ -147,6 +149,39 @@ theorem strict_necessity_transitivity_n3 :
     (∀ x, cyc x x = false) ∧
     (∀ x y, cyc x y = true → cyc y x = false) ∧
     3 * 3 / 4 + 3 - 3 < intervalCount cyc 0 + intervalCount cyc 2 := by
+  sorry
+
+/-- Uniqueness for `N₂ + N₄` (`n ≥ 8`): every causal set on `Fin n` attaining
+`N₂(P) + N₄(P) = ⌊n² / 4⌋ + n - 3` is order-isomorphic to the 3-layer bottleneck
+`bottleneckLt n` or its order dual `fun x y => bottleneckLt n y x`. -/
+theorem even_interior_unique_extremizer_ge8
+    (n : ℕ) (hn : 8 ≤ n)
+    (lt : Fin n → Fin n → Bool) (hP : IsCausalSet lt)
+    (hEq : intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3) :
+    ∃ e : Equiv.Perm (Fin n),
+      (∀ x y, lt (e x) (e y) = bottleneckLt n x y) ∨
+      (∀ x y, lt (e x) (e y) = bottleneckLt n y x) := by
+  sorry
+
+/-- Uniqueness for both the 2D and 4D Benincasa–Dowker action minima (`n ≥ 8`):
+every causal set on `Fin n` attaining the global minimum of `bdAction2` or
+the global minimum of `bdAction4` is order-isomorphic to `bottleneckLt n` or its order dual. -/
+theorem bd2_and_bd4_minima_unique_ge8
+    (n : ℕ) (hn : 8 ≤ n)
+    (lt : Fin n → Fin n → Bool) (hP : IsCausalSet lt)
+    (hMin : bdAction2 lt = -2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ∨
+            bdAction4 lt = -16 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - (n : ℤ) + 4) :
+    ∃ e : Equiv.Perm (Fin n),
+      (∀ x y, lt (e x) (e y) = bottleneckLt n x y) ∨
+      (∀ x y, lt (e x) (e y) = bottleneckLt n y x) := by
+  sorry
+
+/-- Exact self-duality characterization (`n ≥ 3`): `bottleneckLt n` is order-isomorphic
+to its own order dual iff `Even n` (giving 1 unlabelled isomorphism class for even `n ≥ 8`
+and 2 dual classes for odd `n ≥ 9`). -/
+theorem bottleneck_self_dual_iff_even (n : ℕ) (hn : 3 ≤ n) :
+    (∃ e : Equiv.Perm (Fin n), ∀ x y, bottleneckLt n (e x) (e y) = bottleneckLt n y x) ↔
+      Even n := by
   sorry
 
 end EvenInteriorCausalIntervals

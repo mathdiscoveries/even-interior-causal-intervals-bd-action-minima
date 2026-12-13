@@ -17,7 +17,7 @@ public import Mathlib.Tactic.Ring
 namespace EvenInteriorCausalIntervals.Internal
 
 /-- Inductive step identity for `f(k) = ⌊k² / 4⌋ + k - 3` (`k ≥ 4`). -/
-private lemma even_interior_bound_step (k : ℕ) (hk : 4 ≤ k) :
+lemma even_interior_bound_step (k : ℕ) (hk : 4 ≤ k) :
     (k * k / 4 + k - 3) + (k + 3) / 2 = (k + 1) * (k + 1) / 4 + (k + 1) - 3 := by
   rcases Nat.even_or_odd' k with ⟨m, rfl | rfl⟩
   · have hm : 2 ≤ m := by omega
@@ -43,7 +43,7 @@ for any irreflexive symmetric edge relations `e0, e2` with `e0` triangle-free, e
 having at most `2` common `(e0 || e2)`-neighbors in any vertex subset `S`, and `e0 || e2`
 being `K₄`-free, every `S` of cardinality `k ≥ 4` has at most `2 * (⌊k² / 4⌋ + k - 3)`
 ordered `(e0 || e2)`-edges. -/
-private theorem two_color_k4_free_ordered_edges_le
+theorem two_color_k4_free_ordered_edges_le
     {α : Type*} [DecidableEq α]
     (e0 e2 : α → α → Bool)
     (he0_irrefl : ∀ x, e0 x x = false)
@@ -254,16 +254,16 @@ private theorem two_color_k4_free_ordered_edges_le
       omega
 
 /-- Undirected Hasse covering link adjacency `E₀(P)`. -/
-private def causalAdj0 {n : ℕ} (lt : Fin n → Fin n → Bool) (x y : Fin n) : Bool :=
+def causalAdj0 {n : ℕ} (lt : Fin n → Fin n → Bool) (x y : Fin n) : Bool :=
   (lt x y && decide (openIntervalCard lt x y = 0)) ||
   (lt y x && decide (openIntervalCard lt y x = 0))
 
 /-- Undirected 2-element open Alexandrov interval adjacency `E₂(P)`. -/
-private def causalAdj2 {n : ℕ} (lt : Fin n → Fin n → Bool) (x y : Fin n) : Bool :=
+def causalAdj2 {n : ℕ} (lt : Fin n → Fin n → Bool) (x y : Fin n) : Bool :=
   (lt x y && decide (openIntervalCard lt x y = 2)) ||
   (lt y x && decide (openIntervalCard lt y x = 2))
 
-private lemma causal_lt_asym {n : ℕ} {lt : Fin n → Fin n → Bool} (hP : IsCausalSet lt)
+lemma causal_lt_asym {n : ℕ} {lt : Fin n → Fin n → Bool} (hP : IsCausalSet lt)
     {x y : Fin n} (hxy : lt x y = true) : lt y x = false := by
   by_contra h
   have hyx : lt y x = true := by cases h' : lt y x <;> simp_all
@@ -271,7 +271,7 @@ private lemma causal_lt_asym {n : ℕ} {lt : Fin n → Fin n → Bool} (hP : IsC
   rw [hP.1 x] at hxx
   cases hxx
 
-private lemma causal_openIntervalCard_ge_one {n : ℕ} {lt : Fin n → Fin n → Bool}
+lemma causal_openIntervalCard_ge_one {n : ℕ} {lt : Fin n → Fin n → Bool}
     {a b c : Fin n} (hab : lt a b = true) (hbc : lt b c = true) :
     1 ≤ openIntervalCard lt a c := by
   unfold openIntervalCard
@@ -316,7 +316,7 @@ private lemma causal_openIntervalCard_ge_three_right {n : ℕ} {lt : Fin n → F
   omega
 
 /-- Property (P1): the Hasse covering graph `E₀(P)` is triangle-free. -/
-private theorem causalAdj0_triangle_free {n : ℕ} {lt : Fin n → Fin n → Bool}
+theorem causalAdj0_triangle_free {n : ℕ} {lt : Fin n → Fin n → Bool}
     (hP : IsCausalSet lt) (x y z : Fin n)
     (hxy : causalAdj0 lt x y = true) (hyz : causalAdj0 lt y z = true) :
     causalAdj0 lt x z = false := by
@@ -335,8 +335,46 @@ private theorem causalAdj0_triangle_free {n : ℕ} {lt : Fin n → Fin n → Boo
   · have := hP.2 z y x h2 h1; rw [causal_lt_asym hP this] at h3; cases h3
   · have := causal_openIntervalCard_ge_one h2 h1; omega
 
+/-- Every common `G₀₂(P)`-neighbor of a directed `E₂(P)`-pair `u < v` lies strictly between `u` and `v`. -/
+theorem causalAdj2_common_nbr_between {n : ℕ} {lt : Fin n → Fin n → Bool}
+    (hP : IsCausalSet lt) {u v z : Fin n}
+    (huv : lt u v = true) (hcard : openIntervalCard lt u v = 2)
+    (huz : (causalAdj0 lt u z || causalAdj2 lt u z) = true)
+    (hvz : (causalAdj0 lt v z || causalAdj2 lt v z) = true) :
+    lt u z = true ∧ lt z v = true := by
+  have hcmp_u : lt u z = true ∨ lt z u = true := by
+    simp only [causalAdj0, causalAdj2, Bool.or_eq_true, Bool.and_eq_true,
+      decide_eq_true_eq] at huz
+    rcases huz with (⟨h, _⟩ | ⟨h, _⟩) | (⟨h, _⟩ | ⟨h, _⟩)
+    · exact Or.inl h
+    · exact Or.inr h
+    · exact Or.inl h
+    · exact Or.inr h
+  have hcmp_v : lt v z = true ∨ lt z v = true := by
+    simp only [causalAdj0, causalAdj2, Bool.or_eq_true, Bool.and_eq_true,
+      decide_eq_true_eq] at hvz
+    rcases hvz with (⟨h, _⟩ | ⟨h, _⟩) | (⟨h, _⟩ | ⟨h, _⟩)
+    · exact Or.inl h
+    · exact Or.inr h
+    · exact Or.inl h
+    · exact Or.inr h
+  rcases hcmp_u with huz_lt | hzu_lt
+  · rcases hcmp_v with hvz_lt | hzv_lt
+    · have hge3 := causal_openIntervalCard_ge_three_right hP huv hvz_lt hcard
+      have hzu_false := causal_lt_asym hP huz_lt
+      simp only [causalAdj0, causalAdj2, hzu_false, Bool.false_and, Bool.or_false,
+        Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq] at huz
+      rcases huz with ⟨_, c⟩ | ⟨_, c⟩ <;> omega
+    · exact ⟨huz_lt, hzv_lt⟩
+  · have hzv_lt := hP.2 z u v hzu_lt huv
+    have hge3 := causal_openIntervalCard_ge_three_left hP hzu_lt huv hcard
+    have hvz_false := causal_lt_asym hP hzv_lt
+    simp only [causalAdj0, causalAdj2, hvz_false, Bool.false_and, Bool.false_or,
+      Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq] at hvz
+    rcases hvz with ⟨_, c⟩ | ⟨_, c⟩ <;> omega
+
 /-- Property (P2): every `E₂(P)`-edge has at most `2` common `G₀₂(P)`-neighbors in any `S`. -/
-private theorem causalAdj2_common_nbrs_le_two {n : ℕ} {lt : Fin n → Fin n → Bool}
+theorem causalAdj2_common_nbrs_le_two {n : ℕ} {lt : Fin n → Fin n → Bool}
     (hP : IsCausalSet lt) (S : Finset (Fin n)) (x y : Fin n)
     (hxy : causalAdj2 lt x y = true) :
     (S.filter fun z => (causalAdj0 lt x z || causalAdj2 lt x z) &&
@@ -399,7 +437,7 @@ private theorem causalAdj2_common_nbrs_le_two {n : ℕ} {lt : Fin n → Fin n �
     exact hdir y x h c
 
 /-- Property (P3): the combined graph `G₀₂(P) = (V, E₀ ∪ E₂)` is `K₄`-free. -/
-private theorem causalAdj02_k4_free {n : ℕ} {lt : Fin n → Fin n → Bool}
+theorem causalAdj02_k4_free {n : ℕ} {lt : Fin n → Fin n → Bool}
     (hP : IsCausalSet lt) (a b c d : Fin n)
     (hab : a ≠ b) (hac : a ≠ c) (had : a ≠ d) (hbc : b ≠ c) (hbd : b ≠ d) (hcd : c ≠ d)
     (gab : (causalAdj0 lt a b || causalAdj2 lt a b) = true)
@@ -516,7 +554,7 @@ private theorem causalAdj02_k4_free {n : ℕ} {lt : Fin n → Fin n → Bool}
   cases hpr_g
 
 /-- Ordered edge count in `G₀₂(P)` equals `2 * (N₂(P) + N₄(P))`. -/
-private theorem causal_ordered_edges_02_eq {n : ℕ} (lt : Fin n → Fin n → Bool) (hP : IsCausalSet lt) :
+theorem causal_ordered_edges_02_eq {n : ℕ} (lt : Fin n → Fin n → Bool) (hP : IsCausalSet lt) :
     ((Finset.univ ×ˢ Finset.univ : Finset (Fin n × Fin n)).filter fun p =>
       causalAdj0 lt p.1 p.2 || causalAdj2 lt p.1 p.2).card =
     2 * (intervalCount lt 0 + intervalCount lt 2) := by

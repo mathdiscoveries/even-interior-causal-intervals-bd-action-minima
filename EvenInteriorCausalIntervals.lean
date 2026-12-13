@@ -9,3 +9,4 @@ public import EvenInteriorCausalIntervals.Defs
 public import EvenInteriorCausalIntervals.Sharpness
 public import EvenInteriorCausalIntervals.TwoColorInduction
 public import EvenInteriorCausalIntervals.Main
+public import EvenInteriorCausalIntervals.Uniqueness

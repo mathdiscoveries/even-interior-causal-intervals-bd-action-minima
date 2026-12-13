@@ -9,7 +9,10 @@
     "EvenInteriorCausalIntervals.even_interior_n3",
     "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
     "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
-    "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven"
+    "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
+    "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+    "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+    "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even"
   ],
   "definition_names": [],
   "permitted_axioms": [

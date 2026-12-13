@@ -77,7 +77,7 @@ theorem fourLayerLt_neg :
     fourLayerLt 6 1 ⟨1, by decide⟩ ⟨2, by decide⟩ ≠ true := by
   decide
 
-/-! ### Hypothesis-satisfiability witnesses for all 6 binder-bearing compared theorems -/
+/-! ### Hypothesis-satisfiability witnesses for all 9 binder-bearing compared theorems -/
 
 theorem even_interior_causal_intervals_le_nonvacuous :
     ∃ (n : ℕ) (_ : 3 ≤ n) (lt : Fin n → Fin n → Bool) (_ : IsCausalSet lt), True :=
@@ -102,5 +102,22 @@ theorem n4_le_mantel_shift_nonvacuous :
 theorem even_interior_n3_nonvacuous :
     ∃ (lt : Fin 3 → Fin 3 → Bool) (_ : IsCausalSet lt), True :=
   ⟨bottleneckLt 3, isCausalSet_pos, trivial⟩
+
+theorem even_interior_unique_extremizer_ge8_nonvacuous :
+    ∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : IsCausalSet lt)
+      (_ : intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3), True :=
+  let h := bottleneck_three_layer_sharp_all_n 8 (by decide)
+  ⟨8, by decide, bottleneckLt 8, h.1, h.2.1, trivial⟩
+
+theorem bd2_and_bd4_minima_unique_ge8_nonvacuous :
+    ∃ (n : ℕ) (_ : 8 ≤ n) (lt : Fin n → Fin n → Bool) (_ : IsCausalSet lt)
+      (_ : bdAction2 lt = -2 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - 3 * (n : ℤ) + 8 ∨
+           bdAction4 lt = -16 * (((n - 2) * (n - 2) / 4 : ℕ) : ℤ) - (n : ℤ) + 4), True :=
+  let h := bottleneck_three_layer_sharp_all_n 8 (by decide)
+  ⟨8, by decide, bottleneckLt 8, h.1, Or.inl h.2.2.1, trivial⟩
+
+theorem bottleneck_self_dual_iff_even_nonvacuous :
+    ∃ (n : ℕ) (_ : 3 ≤ n), True :=
+  ⟨8, by decide, trivial⟩
 
 end EvenInteriorCausalIntervals.Sanity

@@ -82,6 +82,21 @@
       "kind": "nat_truncating_sub"
     },
     {
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
       "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
       "details": [
         "HDiv.hDiv",
@@ -121,6 +136,21 @@
     },
     {
       "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
       "details": [
         "HSub.hSub at Nat"
       ],
@@ -204,6 +234,21 @@
       "cast_targets": [
         "Nat.cast : ℕ → ℤ"
       ],
+      "name": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "statement": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.bdAction2 lt = -2 * ↑((n - 2) * (n - 2) / 4) - 3 * ↑n + 8 ∨ EvenInteriorCausalIntervals.bdAction4 lt = -16 * ↑((n - 2) * (n - 2) / 4) - ↑n + 4 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x",
+      "statement_sha256": "ef54fbf4ac3dc874c2f3b4d1685f9d5a6136c95f576e5a21e22af0120bfcac20",
+      "statement_typed": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.bdAction2 lt = -2 * (↑((n - 2) * (n - 2) / 4) : ℤ) - 3 * (↑n : ℤ) + 8 ∨ EvenInteriorCausalIntervals.bdAction4 lt = -16 * (↑((n - 2) * (n - 2) / 4) : ℤ) - (↑n : ℤ) + 4 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt ((e : Fin n → Fin n) x) ((e : Fin n → Fin n) y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt ((e : Fin n → Fin n) x) ((e : Fin n → Fin n) y) = EvenInteriorCausalIntervals.bottleneckLt n y x"
+    },
+    {
+      "name": "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ((∃ (e : Equiv.Perm (Fin n)), ∀ (x y : Fin n), EvenInteriorCausalIntervals.bottleneckLt n (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x) ↔ Even n)",
+      "statement_sha256": "53e978da080268213a9d3f2c2e5526da9959964611f0c0c21daba3ca674b7014",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ((∃ (e : Equiv.Perm (Fin n)), ∀ (x y : Fin n), EvenInteriorCausalIntervals.bottleneckLt n ((e : Fin n → Fin n) x) ((e : Fin n → Fin n) y) = EvenInteriorCausalIntervals.bottleneckLt n y x) ↔ Even n)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
       "name": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
       "statement": "∀ (n : ℕ), 3 ≤ n → EvenInteriorCausalIntervals.IsCausalSet (EvenInteriorCausalIntervals.bottleneckLt n) ∧ EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.bottleneckLt n) 0 + EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.bottleneckLt n) 2 = n * n / 4 + n - 3 ∧ EvenInteriorCausalIntervals.bdAction2 (EvenInteriorCausalIntervals.bottleneckLt n) = -2 * ↑((n - 2) * (n - 2) / 4) - 3 * ↑n + 8 ∧ EvenInteriorCausalIntervals.bdAction4 (EvenInteriorCausalIntervals.bottleneckLt n) = -16 * ↑((n - 2) * (n - 2) / 4) - ↑n + 4 ∧ EvenInteriorCausalIntervals.intervalCount (EvenInteriorCausalIntervals.bottleneckLt n) 2 = (n - 2) * (n - 2) / 4",
       "statement_sha256": "846daa49ee8441181c66445ef4d8ff60f6cce8b963160c2b7edb8dac0c277f4c",
@@ -218,6 +263,12 @@
       "name": "EvenInteriorCausalIntervals.even_interior_n3",
       "statement": "∀ (lt : Fin 3 → Fin 3 → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 ≤ 2",
       "statement_sha256": "6fef6f9c235d6c73d1ab513f6ba6b4143eee5e2164ad906496b4e3fdcc6d463c"
+    },
+    {
+      "name": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
+      "statement": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 = n * n / 4 + n - 3 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt (e x) (e y) = EvenInteriorCausalIntervals.bottleneckLt n y x",
+      "statement_sha256": "8d07e847884cc1ac5b3397d12df55ca5bfa22ce088b8b881dbf994da8591590b",
+      "statement_typed": "∀ (n : ℕ), 8 ≤ n → ∀ (lt : Fin n → Fin n → Bool), EvenInteriorCausalIntervals.IsCausalSet lt → EvenInteriorCausalIntervals.intervalCount lt 0 + EvenInteriorCausalIntervals.intervalCount lt 2 = n * n / 4 + n - 3 → ∃ (e : Equiv.Perm (Fin n)), (∀ (x y : Fin n), lt ((e : Fin n → Fin n) x) ((e : Fin n → Fin n) y) = EvenInteriorCausalIntervals.bottleneckLt n x y) ∨ ∀ (x y : Fin n), lt ((e : Fin n → Fin n) x) ((e : Fin n → Fin n) y) = EvenInteriorCausalIntervals.bottleneckLt n y x"
     },
     {
       "cast_targets": [
