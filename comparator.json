@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
+    "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
+    "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
+    "EvenInteriorCausalIntervals.n4_le_mantel_shift",
+    "EvenInteriorCausalIntervals.even_interior_n3",
+    "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
+    "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
+    "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

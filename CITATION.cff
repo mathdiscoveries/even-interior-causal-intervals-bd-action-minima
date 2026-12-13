@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+type: software
+title: "Sharp floor(n^2/4) + n - 3 Bound on Even-Interior Causal Intervals and Global Minima of the 2D and 4D Benincasa-Dowker Actions (Lean 4 Formalization)"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima"

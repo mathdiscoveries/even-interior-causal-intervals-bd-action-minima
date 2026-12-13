@@ -1,0 +1,88 @@
+{
+  "title": "Sharp floor(n^2/4) + n - 3 Bound on Even-Interior Causal Intervals and Global Minima of the 2D and 4D Benincasa-Dowker Actions (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Lean 4 + Mathlib pure-kernel formalization of the sharp finite-poset bound N_2(P) + N_4(P) <= floor(n^2/4) + n - 3 (Benincasa-Dowker 2010 N_1 + N_3 under a one-step index shift) for every finite causal set P on n >= 3 elements, together with unconditional sharp global lower bounds on both the dimensionless 2D and 4D Benincasa-Dowker causal-set actions, universal exact attainment on an extremal 3-layer causal diamond bottleneck, the shifted Mantel bound N_4(P) <= floor((n-2)^2/4), strict necessity witnesses for n >= 3 and transitivity, and exact counts and simultaneous equality characterization for complete 4-layer orders (a, 2, 2, d) (attaining equality iff n = 6 or n = 7). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "causal sets",
+    "Benincasa-Dowker action",
+    "extremal posets",
+    "Alexandrov intervals",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:1001.2725",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1706.06432",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1903.11544",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1709.00064",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2209.00327",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2010.12985",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "doi:10.1103/qdst-yrh6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "doi:10.5281/zenodo.24711005",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "doi:10.5281/zenodo.19718361",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "doi:10.5281/zenodo.25042708",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2412.14036",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "doi:10.1090/s0002-9947-1975-0369090-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Sharp `⌊n²/4⌋ + n - 3` Bound on Even-Interior Causal Intervals and Global Minima of the 2D and 4D Benincasa–Dowker Actions
+
+Standalone pure-kernel Lean 4 + Mathlib formalization (`EvenInteriorCausalIntervals`) proving all `8` of `8` compared theorems unconditionally with zero `sorry` outside `Challenge.lean`, zero `native_decide`, and standard axioms `[propext, Classical.choice, Quot.sound]` only.
+
+- **Companion page:** https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima
+- **Author:** Tyler B. Hughes (generated and checked by AI systems)
+- **Referee status:** No human mathematician has yet refereed the proof.
+
+## Compared Theorems (`Challenge.lean` / `Solution.lean` / `comparator.json`)
+
+1. `EvenInteriorCausalIntervals.even_interior_causal_intervals_le`: for all `n ≥ 3` and every finite causal set `lt` on `Fin n`, `intervalCount lt 0 + intervalCount lt 2 ≤ n * n / 4 + n - 3` (`N₂ + N₄ ≤ ⌊n²/4⌋ + n - 3`, or `N₁ + N₃ ≤ ⌊n²/4⌋ + n - 3` in Benincasa–Dowker 2010 inclusive-interval indexing).
+2. `EvenInteriorCausalIntervals.bd2_and_bd4_action_minima`: unconditional sharp global lower bounds `-2 ⌊(n - 2)²/4⌋ - 3n + 8 ≤ bdAction2 lt` and `-16 ⌊(n - 2)²/4⌋ - n + 4 ≤ bdAction4 lt` for all `n ≥ 3`.
+3. `EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n`: universal simultaneous equality for all `n ≥ 3` on an extremal 3-layer causal diamond bottleneck `(⌊(n - 2)/2⌋, 2, ⌈(n - 2)/2⌉)` with `intervalCount (bottleneckLt n) 2 = (n - 2) * (n - 2) / 4` (not unique in general: for example, dual 3-layer orders `(1, 2, 2)` and `(2, 2, 1)` tie at `n = 5`, and complete 4-layer orders `(a, 2, 2, d)` with `a, d ≥ 1` attain all three bounds iff `n = 6` or `n = 7`; see item 8).
+4. `EvenInteriorCausalIntervals.n4_le_mantel_shift`: sharp shifted Mantel bound `intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4` for all `n ≥ 2` (`intervalCount lt 2` counts pairs with a 2-element open Alexandrov interval, including both 2-element open diamonds and 4-chains).
+5. `EvenInteriorCausalIntervals.even_interior_n3`: direct `n = 3` base case `intervalCount lt 0 + intervalCount lt 2 ≤ 2`.
+6. `EvenInteriorCausalIntervals.strict_necessity_n_ge_3`: strict necessity of `n ≥ 3` via the 2-element chain on `Fin 2`.
+7. `EvenInteriorCausalIntervals.strict_necessity_transitivity_n3`: strict necessity of poset transitivity via the directed 3-cycle on `Fin 3`.
+8. `EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven`: for `a ≥ 1` and `d = n - 4 - a ≥ 1`, the complete 4-layer order `Q_{a,d}` with layer sizes `(a, 2, 2, d)` has `N₂ = 2(n - 2)`, `N₃ = 0`, `N₄ = 2(n - 4)`, `N₅ = 0`, `N₆ = a d`, so `N₂ + N₄ = 4n - 12`, `bdAction2 = 24 - 7n` and `bdAction4 = 132 - 33n`; it attains equality in all three bounds iff `n = 6` or `n = 7` (for example `(1, 2, 2, 1)` at `n = 6` and `(2, 2, 2, 1)`, `(1, 2, 2, 2)` at `n = 7`).
+
+## Local Verification
+
+```bash
+lake build EvenInteriorCausalIntervals Challenge Solution EvenInteriorCausalIntervals.Sanity EvenInteriorCausalIntervals.Verify
+lake env lean EvenInteriorCausalIntervals/Verify.lean
+```
+
+`EvenInteriorCausalIntervals/Sanity.lean` provides `24` public theorems covering affirmative and negative tests for all `9` public definitions and explicit hypothesis-satisfiability witnesses for all `6` binder-bearing compared theorems.
+
+## Prior Work
+
+- Dionigi M. T. Benincasa and Fay Dowker, *The Scalar Curvature of a Causal Set*, Phys. Rev. Lett. 104 (2010), 181301 (`arXiv:1001.2725`, `doi:10.1103/PhysRevLett.104.181301`): introduces the discrete d'Alembertian and 2D/4D Benincasa–Dowker actions (eqs. 13–14, with inclusive-interval indexing shifted by one from closed-cardinality indexing).
+- Lisa Glaser, Denjoe O'Connor, and Sumati Surya, *Finite Size Scaling in 2d Causal Set Quantum Gravity*, Class. Quantum Grav. 35 (2018), 045006 (`arXiv:1706.06432`).
+- Seth P. Loomis and Steve Carlip, *Suppression of non-manifold-like sets in the causal set path integral*, Class. Quantum Grav. 35 (2018), 024002 (`arXiv:1709.00064`).
+- Sumati Surya, *The causal set approach to quantum gravity*, Living Rev. Relativ. 22 (2019), 5 (`arXiv:1903.11544`).
+- Luca Bombelli and Brayden Pilgrim, *A Tale of Two Actions: A Variational Principle for Two-Dimensional Causal Sets*, Class. Quantum Grav. 38 (2021), 085014 (`arXiv:2010.12985`).
+- Peter Carlip, Steve Carlip, and Sumati Surya, *Path integral suppression of badly behaved causal sets*, Class. Quantum Grav. 40 (2023), 095004 (`arXiv:2209.00327`).
+- Adamson and Wallden, *Benincasa-Dowker-Glaser causal set actions by quantum counting* (May 2026, `doi:10.1103/qdst-yrh6`).
+- van den Berg, *Causal-set horizon counts beyond the area law* (Dec 2026, `doi:10.5281/zenodo.24711005`).
+- Sandeman, *Relational Actualism I: Discrete Spacetime, Actualization, and the BDG Growth Kernel* (Apr 2026, `doi:10.5281/zenodo.19718361`).
+- He, *A phase-sensitive failure of leading-entropy estimates for three-layer causal orders* (Dec 2026, `doi:10.5281/zenodo.25042708`).
+- Classical poset and d'Alembertian background: Daniel J. Kleitman and Bruce L. Rothschild (1975), Graham Brightwell and Nicholas Georgiou (2010), and Karen Yeats (2025, `Zbl 1583.83020`).
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

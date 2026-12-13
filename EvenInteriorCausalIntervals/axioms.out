@@ -1,0 +1,31 @@
+'EvenInteriorCausalIntervals.IsCausalSet' does not depend on any axioms
+'EvenInteriorCausalIntervals.openIntervalCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.intervalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.bdAction2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.bdAction4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.bottleneckLayer' does not depend on any axioms
+'EvenInteriorCausalIntervals.bottleneckLt' does not depend on any axioms
+'EvenInteriorCausalIntervals.fourLayerLayer' does not depend on any axioms
+'EvenInteriorCausalIntervals.fourLayerLt' does not depend on any axioms
+'EvenInteriorCausalIntervals.even_interior_causal_intervals_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.bd2_and_bd4_action_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.n4_le_mantel_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.even_interior_n3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.strict_necessity_n_ge_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenInteriorCausalIntervals.strict_necessity_transitivity_n3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.bd2_and_bd4_action_minima_of_even_interior_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EvenInteriorCausalIntervals.Internal.even_interior_causal_intervals_ge4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
