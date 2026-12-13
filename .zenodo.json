@@ -1,5 +1,5 @@
 {
-  "title": "Sharp floor(n^2/4) + n - 3 Bound on Even-Interior Causal Intervals and Global Minima of the 2D and 4D Benincasa-Dowker Actions (Lean 4 Formalization)",
+  "title": "Sharp floor(n^2/4) + n - 3 Bound on Causal Intervals with Zero or Two Interior Elements (N_2 + N_4, n >= 3) and Global Minima of the 2D and 4D Benincasa-Dowker Actions (Lean 4 Formalization)",
   "upload_type": "software",
   "description": "Lean 4 + Mathlib pure-kernel formalization of the sharp finite-poset bound N_2(P) + N_4(P) <= floor(n^2/4) + n - 3 (Benincasa-Dowker 2010 N_1 + N_3 under a one-step index shift) for every finite causal set P on n >= 3 elements, together with unconditional sharp global lower bounds on both the dimensionless 2D and 4D Benincasa-Dowker causal-set actions, universal exact attainment on an extremal 3-layer causal diamond bottleneck, the shifted Mantel bound N_4(P) <= floor((n-2)^2/4), strict necessity witnesses for n >= 3 and transitivity, and exact counts and simultaneous equality characterization for complete 4-layer orders (a, 2, 2, d) (attaining equality iff n = 6 or n = 7). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "creators": [
