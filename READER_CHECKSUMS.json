@@ -116,15 +116,15 @@
     },
     {
       "path": "EvenInteriorCausalIntervals/fidelity.json",
-      "source_sha256": "58cdda766614305068c53322e8708928f32c081645ab2d704dcae48e029712b5",
-      "source_lines": 506,
-      "reader_sha256": "817ac7468a30b39a88d7127ab389380d16c67b57b8699135bd89053e491c80a1",
-      "reader_lines": 453,
+      "source_sha256": "6f704301fce29bc7d1320c11f78c5f1e3a557985aba6f65aa8ecfa89b2cc3ec2",
+      "source_lines": 499,
+      "reader_sha256": "8cc07015987ca50e7b0f6be16cc4a4bf290e870d79f043d50cbe129ba92ed85b",
+      "reader_lines": 446,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "EvenInteriorCausalIntervals/receipt.json",
-      "source_sha256": "a2725e4f757d9d5f742c71d3d305a10e9efe2902c7fa9e165adc674e23c39b42",
+      "source_sha256": "07dfeb37470fc214a3d788bd62e61a6273cf5c603661829cded08de6772a5872",
       "source_lines": 1702,
       "reader_sha256": "723c9ce38cce599546a3cb509596081b1da1cf98c9bdc5875910227cb2bd583a",
       "reader_lines": 1505,
