@@ -27,7 +27,7 @@ lake build EvenInteriorCausalIntervals Challenge Solution EvenInteriorCausalInte
 lake env lean EvenInteriorCausalIntervals/Verify.lean
 ```
 
-`EvenInteriorCausalIntervals/Sanity.lean` provides `27` public theorems covering affirmative and negative tests for all `9` public definitions and explicit hypothesis-satisfiability witnesses for all `9` binder-bearing compared theorems.
+`EvenInteriorCausalIntervals/Sanity.lean` provides `27` public theorems covering affirmative and negative tests for all `9` Challenge definitions shared by `Challenge.lean` and `Defs.lean` and explicit hypothesis-satisfiability witnesses for all `9` binder-bearing compared theorems. `EvenInteriorCausalIntervals/Verify.lean` runs `33` explicit `#print axioms` queries covering those `9` Challenge definitions, all `11` compared theorems, and `13` public auxiliary declarations (including the implementation helpers `EvenInteriorCausalIntervals.Internal.causalAdj0` and `EvenInteriorCausalIntervals.Internal.causalAdj2` in `TwoColorInduction.lean`, which lie outside the Challenge definition surface and are not covered by `Sanity.lean` definition tests or the archived `9`-definition summary in `EvenInteriorCausalIntervals/fidelity.json`).
 
 ## Prior Work
 

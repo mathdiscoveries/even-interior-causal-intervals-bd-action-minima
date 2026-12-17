@@ -25,7 +25,7 @@ open EvenInteriorCausalIntervals.Internal
 /-!
 # Extremal Uniqueness for `n ≥ 8` and Bottleneck Self-Duality
 
-Resolves Section 6 Open Problem 1 unconditionally in pure-kernel Lean 4:
+Establishes extremal uniqueness unconditionally in pure-kernel Lean 4:
 for every `n ≥ 8`, every causal set attaining equality in `N₂ + N₄ ≤ ⌊n² / 4⌋ + n - 3`,
 or minimizing `bdAction2`, or minimizing `bdAction4`, is order-isomorphic to the
 3-layer bottleneck `bottleneckLt n` or its order dual `fun x y => bottleneckLt n y x`.
@@ -1348,7 +1348,7 @@ private noncomputable def permOfPartition {n : ℕ} (hn : 3 ≤ n)
     simp only [toF, hx0, hx1, ↓reduceDIte]
     exact (e2 ⟨x, by simp [L2, hx]⟩).2
 
-/-- **Uniqueness for `N₂ + N₄` (`n ≥ 8`, resolves Section 6 Open Problem 1):**
+/-- **Uniqueness for `N₂ + N₄` (`n ≥ 8`):**
 every causal set on `Fin n` (`n ≥ 8`) attaining `N₂(P) + N₄(P) = ⌊n² / 4⌋ + n - 3`
 is order-isomorphic to the 3-layer bottleneck `bottleneckLt n` or its order dual. -/
 theorem even_interior_unique_extremizer_ge8

@@ -2,355 +2,452 @@
   "schema_version": 2,
   "target": "EvenInteriorCausalIntervals",
   "spec_module": "Challenge",
-  "sources_sha256": "1e64942e0ffe86870d7203a1f3b72250c4a40a1c77a89c34735156c335fa427a",
+  "spec_sha256": "4459fe9d8a22e1acaf9b7a77088b22e09d55dcc0491b5635dfd62799a07aae84",
+  "sources_sha256": "38a6e01b12433a569e2720b6c15081cfbb0b070570aa92539dff7a55c22db2af",
   "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "physics",
+  "open_problems": [],
+  "external_hypotheses": [],
   "scope": {
+    "axiom_reports": 33,
+    "specification_definitions": 9,
+    "compared_theorems": 11,
+    "supporting": 13,
     "claims_total": 11,
     "claims_exact_in_lean": 11,
-    "claims_external_compute_scale": 0,
-    "lean_files": 10,
     "sanity_public_theorems": 27,
-    "summary": "11 of 11 compared theorems (C01-C11) are exact Lean renderings of the ledger claims; 9 of 9 public definitions model the intended objects; 9 required hypothesis witnesses present and 2 claims (C06, C07) have no outer binders; 22 of 22 footguns signed off as harmless; 33 audited declarations use only the standard 3 axioms.",
-    "axiom_reports": 33,
-    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, not all public library declarations."
+    "summary": "11 of 11 compared theorems are exact formalisations of claims C01-C11 (all main, all in abstract); 9 Challenge definitions audited (4 exact, 5 qualified with stated restrictions); 22 footguns signed off; 0 blocking reds, 4 yellows."
   },
-  "external_hypotheses": [],
   "claims": [
     {
       "claim_id": "C01",
-      "informal_statement": "For every natural number `n ≥ 3` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), `intervalCount lt 0 + intervalCount lt 2 ≤ n * n / 4 + n - 3` (i.e., `N₂(P) + N₄(P) ≤ ⌊n²/4⌋ + n - 3`, or `N₁ + N₃ ≤ ⌊n²/4⌋ + n - 3` in Benincasa–Dowker 2010 indexing).",
+      "id": "C01",
       "lean_theorem": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
       "lean_statement_sha256": "212ffdace7f9b48828e5356dc7d26cb568a42bc23684453391ef414769417340",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 3` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), `intervalCount lt 0 + intervalCount lt 2 ≤ n * n / 4 + n - 3` (i.e., `N₂(P) + N₄(P) ≤ ⌊n²/4⌋ + n - 3`, or `N₁ + N₃ ≤ ⌊n²/4⌋ + n - 3` in Benincasa–Dowker 2010 indexing).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C02",
-      "informal_statement": "For every natural number `n ≥ 3` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), unconditionally `-2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8 ≤ bdAction2 lt` and `-16 * ⌊(n - 2)² / 4⌋ - n + 4 ≤ bdAction4 lt`.",
+      "id": "C02",
       "lean_theorem": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
       "lean_statement_sha256": "36ded0cc314b2e92e1cfbf1879cd9dd7c784ef5c01866edf4e5980ec0c2a25e9",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 3` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), unconditionally `-2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8 ≤ bdAction2 lt` and `-16 * ⌊(n - 2)² / 4⌋ - n + 4 ≤ bdAction4 lt`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C03",
-      "informal_statement": "For every natural number `n ≥ 3`, `bottleneckLt n` is a valid causal set (`IsCausalSet (bottleneckLt n)`) attaining exact equality simultaneously in `intervalCount (bottleneckLt n) 0 + intervalCount (bottleneckLt n) 2 = n * n / 4 + n - 3`, `bdAction2 (bottleneckLt n) = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8`, and `bdAction4 (bottleneckLt n) = -16 * ⌊(n - 2)² / 4⌋ - n + 4`, and moreover `intervalCount (bottleneckLt n) 2 = (n - 2) * (n - 2) / 4` (equality in C04).",
+      "id": "C03",
       "lean_theorem": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
       "lean_statement_sha256": "846daa49ee8441181c66445ef4d8ff60f6cce8b963160c2b7edb8dac0c277f4c",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 3`, `bottleneckLt n` is a valid causal set (`IsCausalSet (bottleneckLt n)`) attaining exact equality simultaneously in `intervalCount (bottleneckLt n) 0 + intervalCount (bottleneckLt n) 2 = n * n / 4 + n - 3`, `bdAction2 (bottleneckLt n) = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8`, and `bdAction4 (bottleneckLt n) = -16 * ⌊(n - 2)² / 4⌋ - n + 4`, and moreover `intervalCount (bottleneckLt n) 2 = (n - 2) * (n - 2) / 4` (equality in C04). (This family is an extremal family for all `n ≥ 3`, though not unique at `n = 6, 7` where the 4-layer orders of C08 also attain equality.)",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C04",
-      "informal_statement": "For every natural number `n ≥ 2` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), `intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4`.",
+      "id": "C04",
       "lean_theorem": "EvenInteriorCausalIntervals.n4_le_mantel_shift",
       "lean_statement_sha256": "e4bf8298e533ecd4e0658978c0a31efa6450e437cfb7aa28206b070cb74c2727",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 2` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), `intervalCount lt 2 ≤ (n - 2) * (n - 2) / 4`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C05",
-      "informal_statement": "For every finite causal set `lt` on `Fin 3` (`IsCausalSet lt`), `intervalCount lt 0 + intervalCount lt 2 ≤ 2`.",
+      "id": "C05",
       "lean_theorem": "EvenInteriorCausalIntervals.even_interior_n3",
       "lean_statement_sha256": "6fef6f9c235d6c73d1ab513f6ba6b4143eee5e2164ad906496b4e3fdcc6d463c",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
+      "informal_statement": "For every finite causal set `lt` on `Fin 3` (`IsCausalSet lt`), `intervalCount lt 0 + intervalCount lt 2 ≤ 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C06",
-      "informal_statement": "For the 2-element chain `lt x y = decide (x.val < y.val)` on `Fin 2`, `IsCausalSet lt` holds and `2 * 2 / 4 + 2 - 3 < intervalCount lt 0 + intervalCount lt 2` (`0 < 1`), showing `n ≥ 3` is strictly necessary.",
+      "id": "C06",
       "lean_theorem": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
       "lean_statement_sha256": "266ebb6bffffc2afcf36276188c46540f70b566e598bb0a567ef0d35a097a237",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": "",
+      "informal_statement": "For the 2-element chain `lt x y = decide (x.val < y.val)` on `Fin 2`, `IsCausalSet lt` holds and `2 * 2 / 4 + 2 - 3 < intervalCount lt 0 + intervalCount lt 2` (`0 < 1`), showing `n ≥ 3` is strictly necessary.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C07",
-      "informal_statement": "For the directed 3-cycle `cyc` (`0 → 1 → 2 → 0`) on `Fin 3`, `cyc` is irreflexive and asymmetric yet satisfies `3 * 3 / 4 + 3 - 3 < intervalCount cyc 0 + intervalCount cyc 2` (`2 < 3`), showing transitivity is strictly necessary.",
+      "id": "C07",
       "lean_theorem": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
       "lean_statement_sha256": "82dbf367921ba62750244927223ef7f048874e069227778715825fbfe8094174",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": "",
+      "informal_statement": "For the directed 3-cycle `cyc` (`0 → 1 → 2 → 0`) on `Fin 3`, `cyc` is irreflexive and asymmetric yet satisfies `3 * 3 / 4 + 3 - 3 < intervalCount cyc 0 + intervalCount cyc 2` (`2 < 3`), showing transitivity is strictly necessary.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C08",
-      "informal_statement": "For all natural numbers `n` and `a` with `1 ≤ a` and `a + 5 ≤ n` (so `d = n - 4 - a ≥ 1`), the complete 4-layer order `fourLayerLt n a` with layer sizes `(a, 2, 2, d)` is a valid causal set with `intervalCount _ 0 = 2 * (n - 2)`, `intervalCount _ 1 = 0`, `intervalCount _ 2 = 2 * (n - 4)`, `intervalCount _ 3 = 0`, `intervalCount _ 4 = a * (n - 4 - a)`, hence `N₂ + N₄ = 4 * n - 12`, `bdAction2 = 24 - 7 * n` and `bdAction4 = 132 - 33 * n`; and it attains equality simultaneously in `N₂ + N₄ = n * n / 4 + n - 3`, `bdAction2 = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8` and `bdAction4 = -16 * ⌊(n - 2)² / 4⌋ - n + 4` if and only if `n = 6` or `n = 7`.",
+      "id": "C08",
       "lean_theorem": "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
       "lean_statement_sha256": "f114df91370b53ca481e6aeb3d07277a78f74dbe43eb731c1618e2cd528ba5bc",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
+      "informal_statement": "For all natural numbers `n` and `a` with `1 ≤ a` and `a + 5 ≤ n` (so `d = n - 4 - a ≥ 1`), the complete 4-layer order `fourLayerLt n a` with layer sizes `(a, 2, 2, d)` is a valid causal set with `intervalCount _ 0 = 2 * (n - 2)`, `intervalCount _ 1 = 0`, `intervalCount _ 2 = 2 * (n - 4)`, `intervalCount _ 3 = 0`, `intervalCount _ 4 = a * (n - 4 - a)`, hence `N₂ + N₄ = 4 * n - 12`, `bdAction2 = 24 - 7 * n` and `bdAction4 = 132 - 33 * n`; and it attains equality simultaneously in `N₂ + N₄ = n * n / 4 + n - 3`, `bdAction2 = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8` and `bdAction4 = -16 * ⌊(n - 2)² / 4⌋ - n + 4` if and only if `n = 6` or `n = 7`. (Since `intervalCount _ 4 = a d ≥ 1` while the bottleneck of C03 has no open interval with more than 2 elements, these equality cases are not isomorphic to the bottleneck.)",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C09",
-      "informal_statement": "For every natural number `n ≥ 8` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`) attaining equality `intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3` (`N₂(P) + N₄(P) = ⌊n²/4⌋ + n - 3`), there exists a permutation `e : Equiv.Perm (Fin n)` such that either `∀ x y, lt (e x) (e y) = bottleneckLt n x y` (order-isomorphic to `bottleneckLt n`) or `∀ x y, lt (e x) (e y) = bottleneckLt n y x` (order-isomorphic to its order dual).",
+      "id": "C09",
       "lean_theorem": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
       "lean_statement_sha256": "8d07e847884cc1ac5b3397d12df55ca5bfa22ce088b8b881dbf994da8591590b",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 8` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`) attaining equality `intervalCount lt 0 + intervalCount lt 2 = n * n / 4 + n - 3` (`N₂(P) + N₄(P) = ⌊n²/4⌋ + n - 3`), there exists a permutation `e : Equiv.Perm (Fin n)` such that either `∀ x y, lt (e x) (e y) = bottleneckLt n x y` (order-isomorphic to `bottleneckLt n`) or `∀ x y, lt (e x) (e y) = bottleneckLt n y x` (order-isomorphic to its order dual).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C10",
-      "informal_statement": "For every natural number `n ≥ 8` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), if `lt` attains the sharp global minimum of `bdAction2` (`bdAction2 lt = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8`) OR the sharp global minimum of `bdAction4` (`bdAction4 lt = -16 * ⌊(n - 2)² / 4⌋ - n + 4`), then there exists a permutation `e : Equiv.Perm (Fin n)` such that either `∀ x y, lt (e x) (e y) = bottleneckLt n x y` or `∀ x y, lt (e x) (e y) = bottleneckLt n y x`.",
+      "id": "C10",
       "lean_theorem": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
       "lean_statement_sha256": "ef54fbf4ac3dc874c2f3b4d1685f9d5a6136c95f576e5a21e22af0120bfcac20",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 8` and every finite causal set `lt` on `Fin n` (`IsCausalSet lt`), if `lt` attains the sharp global minimum of `bdAction2` (`bdAction2 lt = -2 * ⌊(n - 2)² / 4⌋ - 3 * n + 8`) OR the sharp global minimum of `bdAction4` (`bdAction4 lt = -16 * ⌊(n - 2)² / 4⌋ - n + 4`), then there exists a permutation `e : Equiv.Perm (Fin n)` such that either `∀ x y, lt (e x) (e y) = bottleneckLt n x y` or `∀ x y, lt (e x) (e y) = bottleneckLt n y x`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C11",
-      "informal_statement": "For every natural number `n ≥ 3`, the 3-layer bottleneck `bottleneckLt n` is order-isomorphic to its own order dual (`∃ e : Equiv.Perm (Fin n), ∀ x y, bottleneckLt n (e x) (e y) = bottleneckLt n y x`) if and only if `Even n`",
+      "id": "C11",
       "lean_theorem": "EvenInteriorCausalIntervals.bottleneck_self_dual_iff_even",
       "lean_statement_sha256": "53e978da080268213a9d3f2c2e5526da9959964611f0c0c21daba3ca674b7014",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+      "informal_statement": "For every natural number `n ≥ 3`, the 3-layer bottleneck `bottleneckLt n` is order-isomorphic to its own order dual (`∃ e : Equiv.Perm (Fin n), ∀ x y, bottleneckLt n (e x) (e y) = bottleneckLt n y x`) if and only if `Even n` (so for `n ≥ 8` there is `1` unlabelled extremizer isomorphism class when `n` is even and `2` dual isomorphism classes when `n` is odd).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+      "outside_lean_barrier": null
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
-      "justification": "Nat division (n-2)*(n-2)/4 is the intended floor((n-2)^2/4); the result is cast to Z only after flooring, matching the ledger."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
-      "justification": "Only Nat subtraction is n - 2 inside the cast; n >= 3 so it never truncates. Remaining subtractions are in Z."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
-      "justification": "Same floor((n-2)^2/4) constant as C02, computed in Nat then cast; intended floor."
+      "justification": "Nat floor division is intended: (n-2)*(n-2)/4 is floor((n-2)^2/4).",
+      "file": "Challenge.lean",
+      "line": 84
     },
     {
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_action_minima",
       "kind": "nat_truncating_sub",
-      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
-      "justification": "n - 2 with n >= 8 never truncates; other subtractions are in Z."
+      "justification": "n - 2 is Nat subtraction under hn : 3 <= n, so it never truncates; Q is cast to Z before the signed arithmetic.",
+      "file": "Challenge.lean",
+      "line": 84
     },
     {
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: floor((n-2)^2/4).",
+      "file": "Challenge.lean",
+      "line": 172
+    },
+    {
+      "declaration": "EvenInteriorCausalIntervals.bd2_and_bd4_minima_unique_ge8",
       "kind": "nat_truncating_sub",
+      "justification": "n - 2 under hn : 8 <= n never truncates; Q is cast to Z first.",
+      "file": "Challenge.lean",
+      "line": 172
+    },
+    {
       "declaration": "EvenInteriorCausalIntervals.bdAction2",
-      "justification": "Static false positive: every subtraction in bdAction2 is between Z-cast terms ((n : Z), (intervalCount _ : Z)); no Nat subtraction occurs, confirmed by the kernel pass not flagging it."
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: every subtraction is in Z after each Nat count is cast (kernel extraction lists no Nat HSub here).",
+      "file": "Challenge.lean",
+      "line": 41
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bdAction4",
-      "justification": "Static false positive: every subtraction in bdAction4 is in Z after explicit casts; no Nat subtraction occurs, confirmed by the kernel pass not flagging it."
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: every subtraction is in Z after each Nat count is cast (kernel extraction lists no Nat HSub here).",
+      "file": "Challenge.lean",
+      "line": 48
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
-      "justification": "(n - 2) / 2 is the intended floor((n-2)/2) bottom-layer size; the top layer takes the remaining ceil((n-2)/2) labels."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: bottom layer size floor((n-2)/2), top layer then ceil((n-2)/2).",
+      "file": "Challenge.lean",
+      "line": 54
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bottleneckLayer",
-      "justification": "n - 2 truncates only for n < 2, where every theorem using bottleneckLt is out of scope (all require n >= 3); the backtranslation records the degenerate n = 0, 1, 2 layer sizes explicitly."
+      "kind": "nat_truncating_sub",
+      "justification": "n - 2 truncates only for n < 2; every compared theorem using the bottleneck assumes n >= 3, so truncation is never reached there.",
+      "file": "Challenge.lean",
+      "line": 54
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
-      "justification": "n*n/4 and (n-2)*(n-2)/4 are the intended floors floor(n^2/4) and floor((n-2)^2/4)."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: n*n/4 is floor(n^2/4).",
+      "file": "Challenge.lean",
+      "line": 96
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.bottleneck_three_layer_sharp_all_n",
-      "justification": "n*n/4 + n - 3 >= 5 and n - 2 >= 1 for n >= 3, so no Nat subtraction truncates."
+      "kind": "nat_truncating_sub",
+      "justification": "n*n/4 + n - 3 >= 0 for n >= 3 and n - 2 >= 1, so no truncation.",
+      "file": "Challenge.lean",
+      "line": 96
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
-      "justification": "n*n/4 is the intended floor(n^2/4)."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: floor(n^2/4).",
+      "file": "Challenge.lean",
+      "line": 76
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.even_interior_causal_intervals_le",
-      "justification": "Parsed (n*n/4 + n) - 3 with minuend >= 5 for n >= 3: never truncates."
+      "kind": "nat_truncating_sub",
+      "justification": "Subtraction is (n*n/4 + n) - 3 with n >= 3, never truncating.",
+      "file": "Challenge.lean",
+      "line": 76
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
-      "justification": "n*n/4 is the intended floor(n^2/4) in the equality hypothesis."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: floor(n^2/4).",
+      "file": "Challenge.lean",
+      "line": 160
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.even_interior_unique_extremizer_ge8",
-      "justification": "For n >= 8, n*n/4 + n - 3 >= 21: never truncates, so hEq is the intended integer equality."
+      "kind": "nat_truncating_sub",
+      "justification": "Subtraction is (n*n/4 + n) - 3 with n >= 8, never truncating.",
+      "file": "Challenge.lean",
+      "line": 160
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
-      "justification": "n*n/4 and (n-2)*(n-2)/4 are the intended floors."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended in floor(n^2/4) and floor((n-2)^2/4).",
+      "file": "Challenge.lean",
+      "line": 119
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.four_layer_ties_iff_six_or_seven",
-      "justification": "a >= 1 and a + 5 <= n give n >= 6, so n - 2, n - 4, n - 4 - a >= 1, 4n - 12 >= 12 and n*n/4 + n - 3 >= 12: no Nat subtraction truncates."
+      "kind": "nat_truncating_sub",
+      "justification": "ha and hd give n >= a + 5 >= 6, so n - 2, n - 4, n - 4 - a (>= 1), 4*n - 12 and n*n/4 + n - 3 never truncate.",
+      "file": "Challenge.lean",
+      "line": 110
     },
     {
-      "kind": "division_operator",
       "declaration": "EvenInteriorCausalIntervals.n4_le_mantel_shift",
-      "justification": "(n-2)*(n-2)/4 is the intended floor((n-2)^2/4)."
+      "kind": "division_operator",
+      "justification": "Nat floor division is intended: floor((n-2)^2/4).",
+      "file": "Challenge.lean",
+      "line": 129
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "EvenInteriorCausalIntervals.n4_le_mantel_shift",
-      "justification": "n - 2 with n >= 2 never truncates."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
-      "justification": "Closed numeral 2*2/4 = 1, exactly floor(4/4)."
-    },
-    {
       "kind": "nat_truncating_sub",
+      "justification": "n - 2 under hn : 2 <= n never truncates.",
+      "file": "Challenge.lean",
+      "line": 129
+    },
+    {
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
-      "justification": "2*2/4 + 2 - 3 = 3 - 3 = 0 exactly; the Z value is also 0, so the strict inequality 0 < 1 is not an artefact of truncation."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
-      "justification": "Closed numeral 3*3/4 = 2 = floor(9/4), the intended bound."
+      "justification": "Literal 2*2/4 = 1 = floor(4/4); floor intended.",
+      "file": "Challenge.lean",
+      "line": 141
     },
     {
+      "declaration": "EvenInteriorCausalIntervals.strict_necessity_n_ge_3",
       "kind": "nat_truncating_sub",
+      "justification": "1 + 2 - 3 = 0 exactly; no truncation, same as the integer value.",
+      "file": "Challenge.lean",
+      "line": 141
+    },
+    {
       "declaration": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
-      "justification": "3*3/4 + 3 - 3 = 2 exactly (minuend 5 >= 3): no truncation."
+      "kind": "division_operator",
+      "justification": "Literal 3*3/4 = 2 = floor(9/4); floor intended.",
+      "file": "Challenge.lean",
+      "line": 151
+    },
+    {
+      "declaration": "EvenInteriorCausalIntervals.strict_necessity_transitivity_n3",
+      "kind": "nat_truncating_sub",
+      "justification": "2 + 3 - 3 = 2 exactly; no truncation.",
+      "file": "Challenge.lean",
+      "line": 151
     }
   ],
   "domain_model_checks": [
     {
-      "decl": "EvenInteriorCausalIntervals.intervalCount",
-      "discipline": "pure-math",
-      "canonical_reference": "Interval abundance N_{k+1} of Benincasa-Dowker 2010 (number of causal pairs whose inclusive interval has k+2 elements).",
+      "decl": "EvenInteriorCausalIntervals.IsCausalSet",
+      "discipline": "physics",
+      "canonical_reference": "A finite causal set is a finite strict partial order (irreflexive, transitive; local finiteness is automatic for finite sets), the basic kinematic object of causal set theory (Bombelli, Lee, Meyer, Sorkin 1987).",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Counts ordered pairs with lt x y and open interval size k; for causal relations each related pair is counted once. The ledger states the one-step index shift to BD indexing explicitly. Tests: n = 4 bottleneck has 4 links, not 0."
+      "notes": "Bool-valued strict order on Fin n; every finite causal set of size n is isomorphic to such a relation. Sanity pos/neg tests confirmed (bottleneck 3 is causal; the all-true relation on Fin 1 is not)."
     },
     {
       "decl": "EvenInteriorCausalIntervals.openIntervalCard",
-      "discipline": "pure-math",
-      "canonical_reference": "Cardinality of the open Alexandrov interval {z : x < z < y}.",
+      "discipline": "physics",
+      "canonical_reference": "Cardinality of the open Alexandrov (causal) interval (x, y) = {z : x < z < y}.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Counts z with lt x z && lt z y; for causal relations the endpoints are excluded by irreflexivity. Tests: interval (0,3) in the n = 4 bottleneck has size 2, not 0."
+      "notes": "For causal relations, irreflexivity excludes endpoints; the definition is total on arbitrary relations, which is only exercised by the C07 cycle, where it gives the intended 0. Sanity value 2 for (0,3) in bottleneck 4 recomputed."
     },
     {
-      "decl": "EvenInteriorCausalIntervals.IsCausalSet",
-      "discipline": "pure-math",
-      "canonical_reference": "Strict partial order (irreflexive, transitive relation) on a finite set; finite causal set as in Bombelli-Lee-Meyer-Sorkin and Surya 2019.",
+      "decl": "EvenInteriorCausalIntervals.intervalCount",
+      "discipline": "physics",
+      "canonical_reference": "Interval abundance: the number of causal pairs x < y whose order interval [x, y] has k + 2 elements, i.e. N_{k+1} in the Benincasa–Dowker convention where N_i counts (i+1)-element order intervals.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Irreflexive + transitive on Fin n, which implies asymmetry; local finiteness is automatic. Every finite poset has a Fin n labelling, so quantifying over Bool relations on Fin n covers all finite causal sets. Tests: bottleneckLt 3 accepted, total relation on Fin 1 rejected."
-    },
-    {
-      "decl": "EvenInteriorCausalIntervals.bdAction4",
-      "discipline": "pure-math",
-      "canonical_reference": "Benincasa-Dowker 2010 4D action, proportional to N - N_1 + 9N_2 - 16N_3 + 8N_4 (BD indexing).",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "n - C0 + 9 C1 - 16 C2 + 8 C3 in Z; coefficients match BD 2010 up to the declared positive normalisation. Tests: value -16 on the n = 4 bottleneck (4 - 4 - 16), not 0."
+      "notes": "Counts ordered pairs with lt p.1 p.2 true; asymmetry makes each causal pair count once. One-step index shift vs BD is documented in the definition. Sanity value 4 links in bottleneck 4 recomputed."
     },
     {
       "decl": "EvenInteriorCausalIntervals.bdAction2",
-      "discipline": "pure-math",
-      "canonical_reference": "Benincasa-Dowker 2010 2D action, proportional to N - 2N_1 + 4N_2 - 2N_3 (BD indexing).",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "n - 2 C0 + 4 C1 - 2 C2 in Z with each count cast separately; equals the BD 2D action up to the positive normalisation the ledger declares. Tests: value -6 on the n = 4 bottleneck (4 - 8 - 2), not 0."
+      "discipline": "physics",
+      "canonical_reference": "Two-dimensional Benincasa–Dowker causal-set action S/hbar = N - 2 N_1 + 4 N_2 - 2 N_3, with N_i the number of (i+1)-element order intervals (Benincasa and Dowker, Phys. Rev. Lett. 104, 181301, 2010).",
+      "fidelity": "qualified",
+      "restrictions": [
+        "Dimensionless and unnormalized: the overall positive prefactor of the Benincasa–Dowker action (hbar and the discreteness-scale factor) is dropped, and the unsmeared (non-epsilon) action is used; positive rescaling preserves minimisers and the ordering of action values."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "Dimensionless unnormalized two-dimensional Benincasa–Dowker causal-set action",
+        "positive normalization constant"
+      ],
+      "notes": "Coefficient vector agrees with the Benincasa–Dowker action as recalled by the auditor; the equation numbers cited in the docstring were not re-checked against the paper (no web access used). Cast-then-subtract in Z; no truncation. Sanity value -6 for bottleneck 4 recomputed."
     },
     {
-      "decl": "EvenInteriorCausalIntervals.bottleneckLt",
-      "discipline": "pure-math",
-      "canonical_reference": "Complete (ordinal-sum of antichains) 3-layer order: x < y iff layer(x) < layer(y).",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "decide (layer x < layer y), which relates every lower layer to every higher one including across the middle layer, as intended. Tests: 0 < 3 true, 3 < 0 false at n = 4."
+      "decl": "EvenInteriorCausalIntervals.bdAction4",
+      "discipline": "physics",
+      "canonical_reference": "Four-dimensional Benincasa–Dowker causal-set action proportional (positive constant 4/sqrt(6) at the discreteness scale) to N - N_1 + 9 N_2 - 16 N_3 + 8 N_4 (Benincasa and Dowker, Phys. Rev. Lett. 104, 181301, 2010).",
+      "fidelity": "qualified",
+      "restrictions": [
+        "Dimensionless and unnormalized: the overall positive prefactor of the Benincasa–Dowker action (hbar and the discreteness-scale factor) is dropped, and the unsmeared (non-epsilon) action is used; positive rescaling preserves minimisers and the ordering of action values."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "Dimensionless unnormalized four-dimensional Benincasa–Dowker causal-set action",
+        "positive normalization constant"
+      ],
+      "notes": "Coefficient vector agrees with the Benincasa–Dowker action as recalled by the auditor; the equation numbers cited in the docstring were not re-checked against the paper (no web access used). Cast-then-subtract in Z; no truncation. Sanity value -16 for bottleneck 4 recomputed."
     },
     {
       "decl": "EvenInteriorCausalIntervals.bottleneckLayer",
       "discipline": "pure-math",
-      "canonical_reference": "Layer index of the complete 3-layer order with layer sizes (floor((n-2)/2), 2, ceil((n-2)/2)).",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Labels below floor((n-2)/2) are layer 0, the next 2 are layer 1, the rest layer 2, giving exactly the ledger sizes for n >= 2. Tests: label 0 at n = 4 is layer 0, not 1."
+      "canonical_reference": "Layer index of the complete 3-layer (ordinal-sum of antichains) order with layer sizes floor((n-2)/2), 2, ceil((n-2)/2).",
+      "fidelity": "qualified",
+      "restrictions": [
+        "Layer sizes are as described only for n >= 2 (Nat subtraction truncates below); every compared theorem using it assumes n >= 3."
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "theorem bottleneck_three_layer_sharp_all_n (n : ℕ) (hn : 3 ≤ n) :"
+      ],
+      "notes": "Layer sizes recomputed for n = 3..20. Sanity layer of label 0 in n = 4 is 0, not 1, as tested."
     },
     {
-      "decl": "EvenInteriorCausalIntervals.fourLayerLt",
+      "decl": "EvenInteriorCausalIntervals.bottleneckLt",
       "discipline": "pure-math",
-      "canonical_reference": "Complete 4-layer order Q_{a,d}: x < y iff layer(x) < layer(y).",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "decide on the layer indices, relating all upward cross-layer pairs. Tests: 0 < 5 true and 1 < 2 false (same layer) at (6,1)."
+      "canonical_reference": "Complete 3-layer order: x < y iff the layer of x is strictly below the layer of y (ordinal sum A_b + A_2 + A_t of antichains).",
+      "fidelity": "qualified",
+      "restrictions": [
+        "A 3-layer order with a 2-element middle layer only for n >= 2; compared theorems assume n >= 3 (n >= 8 for uniqueness)."
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "theorem bottleneck_three_layer_sharp_all_n (n : ℕ) (hn : 3 ≤ n) :"
+      ],
+      "notes": "Strict, transitive; includes bottom-to-top pairs across the middle layer, as required for a complete layered order. Sanity pos/neg on (0,3)/(3,0) in n = 4 recomputed."
     },
     {
       "decl": "EvenInteriorCausalIntervals.fourLayerLayer",
       "discipline": "pure-math",
       "canonical_reference": "Layer index of the complete 4-layer order Q_{a,d} with layer sizes (a, 2, 2, d), d = n - 4 - a.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Thresholds a, a + 2, a + 4 match the ledger; under the C08 hypotheses all four layers are nonempty. Tests: label 5 at (6,1) is layer 3; label 1 is not layer 0."
+      "fidelity": "qualified",
+      "restrictions": [
+        "Describes Q_{a,d} with positive end layers only when 1 <= a and a + 5 <= n; otherwise layers may be empty or cut short."
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "theorem four_layer_ties_iff_six_or_seven (n a : ℕ) (ha : 1 ≤ a) (hd : a + 5 ≤ n) :"
+      ],
+      "notes": "Sanity values (label 5 -> 3, label 1 -> not 0) recomputed."
+    },
+    {
+      "decl": "EvenInteriorCausalIntervals.fourLayerLt",
+      "discipline": "pure-math",
+      "canonical_reference": "Complete 4-layer order Q_{a,d}: x < y iff the layer of x is strictly below the layer of y.",
+      "fidelity": "qualified",
+      "restrictions": [
+        "Is the order Q_{a,d} with d >= 1 only under 1 <= a and a + 5 <= n, which the one compared theorem using it assumes."
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "restriction_excerpts": [
+        "theorem four_layer_ties_iff_six_or_seven (n a : ℕ) (ha : 1 ≤ a) (hd : a + 5 ≤ n) :"
+      ],
+      "notes": "Interval counts N2..N6 recomputed for every admissible (n, a) with n <= 16; ties with the bound only at n = 6, 7."
     }
   ]
 }

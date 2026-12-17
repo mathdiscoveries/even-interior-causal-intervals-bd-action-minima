@@ -13,7 +13,7 @@ namespace EvenInteriorCausalIntervals.Sanity
 
 open EvenInteriorCausalIntervals
 
-/-! ### Affirmative and negative definition tests (all 9 public definitions) -/
+/-! ### Affirmative and negative definition tests (all 9 Challenge definitions shared by `Challenge.lean` and `Defs.lean`) -/
 
 theorem isCausalSet_pos : IsCausalSet (bottleneckLt 3) :=
   (bottleneck_three_layer_sharp_all_n 3 (by decide)).1

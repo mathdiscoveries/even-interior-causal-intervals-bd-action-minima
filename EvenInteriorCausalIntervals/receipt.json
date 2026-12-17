@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "EvenInteriorCausalIntervals/Verify.lean",
-  "declarations_verified": 33,
-  "axioms_stdout_sha256": "a6f566675782015b4ea401702a6a4f8852a93b8342604b700afb5b37f73e795a",
+  "print_axioms_statements": 33,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -335,6 +334,409 @@
     },
     "errors": []
   },
+  "target": "EvenInteriorCausalIntervals",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "EvenInteriorCausalIntervals/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "38a6e01b12433a569e2720b6c15081cfbb0b070570aa92539dff7a55c22db2af",
+  "per_file_sha256": {
+    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
+    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
+    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
+    "EvenInteriorCausalIntervals/Sanity.lean": "f201775d25b277cfe48dd31005e18d65f1c619c434ba74b6f267d7de3ccf98c0",
+    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
+    "EvenInteriorCausalIntervals/Uniqueness.lean": "d7235c1527482247ea0024c8bb4408a1ece7bc87e26519ed2baeec4c6cb9f29b",
+    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20"
+  },
+  "inputs_sha256": {
+    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20",
+    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
+    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
+    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
+    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
+    "EvenInteriorCausalIntervals/Uniqueness.lean": "d7235c1527482247ea0024c8bb4408a1ece7bc87e26519ed2baeec4c6cb9f29b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf"
+  },
+  "per_file_code_signatures": {
+    "EvenInteriorCausalIntervals.lean": {
+      "code_sha256": "e603e4d8485ecd972fac479dcd09a03978e5c9330b9e92e4219464a9a43d0ac6",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Defs.lean": {
+      "code_sha256": "d6d686c40a23af1ec86f35cafebfb7255898968ea24edb951f13c9150ab0f332",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Main.lean": {
+      "code_sha256": "450054d2801d3aa97ec2f02c3123e708de02c40d74283d420f52c429cfc4ebd8",
+      "code_lines": 23,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Sanity.lean": {
+      "code_sha256": "7d7f500c721655ed588e42b61b46d28699f7b06ca93496490a77694c96d3adfd",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Sharpness.lean": {
+      "code_sha256": "db2cfcc3464853776aa1a96fc97509357d9ef16ebe169cd263e506d82fd71d75",
+      "code_lines": 925,
+      "doc_slots": [
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "mod_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "decl_doc"
+        ],
+        [
+          448,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "mod_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          812,
+          false,
+          "decl_doc"
+        ],
+        [
+          834,
+          false,
+          "mod_doc"
+        ],
+        [
+          834,
+          false,
+          "decl_doc"
+        ],
+        [
+          901,
+          false,
+          "decl_doc"
+        ],
+        [
+          911,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/TwoColorInduction.lean": {
+      "code_sha256": "dcacf12eadf02a8975460abedf7797051c21153a20dab5b6a1285c95ad98a57b",
+      "code_lines": 589,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          522,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Uniqueness.lean": {
+      "code_sha256": "38315739a04ab6831ab2a11df33e75923ae4d9fe85536cbe81e22876f28a4858",
+      "code_lines": 1613,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          731,
+          false,
+          "decl_doc"
+        ],
+        [
+          788,
+          false,
+          "decl_doc"
+        ],
+        [
+          905,
+          false,
+          "decl_doc"
+        ],
+        [
+          1115,
+          false,
+          "decl_doc"
+        ],
+        [
+          1147,
+          false,
+          "decl_doc"
+        ],
+        [
+          1298,
+          false,
+          "decl_doc"
+        ],
+        [
+          1463,
+          false,
+          "decl_doc"
+        ],
+        [
+          1498,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EvenInteriorCausalIntervals/Verify.lean": {
+      "code_sha256": "643fd9faa127b9adba181fbbaa458d01e9b2a9b5ebba5951d195ec90711a155f",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf",
+    "lakefile.toml": "62b24387b236a7a129ca370688f0809b389ad6cebc442c16ef62c09237fdeb53"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_neg",
+      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_pos",
+      "EvenInteriorCausalIntervals.Sanity.bdAction4_neg",
+      "EvenInteriorCausalIntervals.Sanity.isCausalSet_neg",
+      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_pos",
+      "EvenInteriorCausalIntervals.Sanity.intervalCount_neg",
+      "EvenInteriorCausalIntervals.Sanity.bdAction2_pos",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_neg",
+      "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_pos",
+      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.isCausalSet_pos",
+      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_pos",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bdAction4_pos",
+      "EvenInteriorCausalIntervals.Sanity.intervalCount_pos",
+      "EvenInteriorCausalIntervals.Sanity.bdAction2_neg",
+      "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_pos",
+      "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
+      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_neg",
+      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_neg"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 9,
+    "negative_tests": 9,
+    "errors": []
+  },
+  "declarations_verified": 33,
+  "axioms_stdout_sha256": "a6f566675782015b4ea401702a6a4f8852a93b8342604b700afb5b37f73e795a",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1099,406 +1501,5 @@
         "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg"
       ]
     }
-  },
-  "target": "EvenInteriorCausalIntervals",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "EvenInteriorCausalIntervals/Sanity.lean",
-  "source_files": 8,
-  "sources_sha256": "1e64942e0ffe86870d7203a1f3b72250c4a40a1c77a89c34735156c335fa427a",
-  "per_file_sha256": {
-    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
-    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
-    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
-    "EvenInteriorCausalIntervals/Sanity.lean": "dd748a83439b102210377c42baf3e965c42f033eb28c11f809c99276b1717397",
-    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
-    "EvenInteriorCausalIntervals/Uniqueness.lean": "f39a133087c8351db169beb4b4fef4d38f60c3f768d8d5783fe4c32b42cfbb85",
-    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20"
-  },
-  "inputs_sha256": {
-    "EvenInteriorCausalIntervals/Verify.lean": "9b3ceb5da65c3e3b01d007cd2e8c2fabc91075992fa0fd78a29ecc52ad05ef20",
-    "EvenInteriorCausalIntervals.lean": "ec7a71946dc6000ed9d0375b4aa0cfb88deb62082e13fb0455aeb6fde5ec4bd6",
-    "EvenInteriorCausalIntervals/Defs.lean": "d8cb5d0925302181bdb0f926af48ec62827ec841513abe46b3d4a3dd6d0c0eea",
-    "EvenInteriorCausalIntervals/Main.lean": "e8fc5987ddebf60f6b9dcfb5d79055111c4b4009ac9b83525710dcd7af09f1b8",
-    "EvenInteriorCausalIntervals/Sharpness.lean": "dc64cbb5c3926c457289ab76666f6f11568a8aa034cf24c859adcb041a7322ec",
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": "5f1b3cee1b00e10910f69bc69084d8a16df59351f9e720e597ef06cfc845592f",
-    "EvenInteriorCausalIntervals/Uniqueness.lean": "f39a133087c8351db169beb4b4fef4d38f60c3f768d8d5783fe4c32b42cfbb85",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf"
-  },
-  "per_file_code_signatures": {
-    "EvenInteriorCausalIntervals.lean": {
-      "code_sha256": "e603e4d8485ecd972fac479dcd09a03978e5c9330b9e92e4219464a9a43d0ac6",
-      "code_lines": 6,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Defs.lean": {
-      "code_sha256": "d6d686c40a23af1ec86f35cafebfb7255898968ea24edb951f13c9150ab0f332",
-      "code_lines": 27,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Main.lean": {
-      "code_sha256": "450054d2801d3aa97ec2f02c3123e708de02c40d74283d420f52c429cfc4ebd8",
-      "code_lines": 23,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Sanity.lean": {
-      "code_sha256": "7d7f500c721655ed588e42b61b46d28699f7b06ca93496490a77694c96d3adfd",
-      "code_lines": 82,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          49,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Sharpness.lean": {
-      "code_sha256": "db2cfcc3464853776aa1a96fc97509357d9ef16ebe169cd263e506d82fd71d75",
-      "code_lines": 925,
-      "doc_slots": [
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          269,
-          false,
-          "mod_doc"
-        ],
-        [
-          298,
-          false,
-          "decl_doc"
-        ],
-        [
-          430,
-          false,
-          "decl_doc"
-        ],
-        [
-          448,
-          false,
-          "decl_doc"
-        ],
-        [
-          485,
-          false,
-          "mod_doc"
-        ],
-        [
-          485,
-          false,
-          "decl_doc"
-        ],
-        [
-          613,
-          false,
-          "decl_doc"
-        ],
-        [
-          812,
-          false,
-          "decl_doc"
-        ],
-        [
-          834,
-          false,
-          "mod_doc"
-        ],
-        [
-          834,
-          false,
-          "decl_doc"
-        ],
-        [
-          901,
-          false,
-          "decl_doc"
-        ],
-        [
-          911,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/TwoColorInduction.lean": {
-      "code_sha256": "dcacf12eadf02a8975460abedf7797051c21153a20dab5b6a1285c95ad98a57b",
-      "code_lines": 589,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          241,
-          false,
-          "decl_doc"
-        ],
-        [
-          292,
-          false,
-          "decl_doc"
-        ],
-        [
-          310,
-          false,
-          "decl_doc"
-        ],
-        [
-          346,
-          false,
-          "decl_doc"
-        ],
-        [
-          407,
-          false,
-          "decl_doc"
-        ],
-        [
-          522,
-          false,
-          "decl_doc"
-        ],
-        [
-          572,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Uniqueness.lean": {
-      "code_sha256": "38315739a04ab6831ab2a11df33e75923ae4d9fe85536cbe81e22876f28a4858",
-      "code_lines": 1613,
-      "doc_slots": [
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          469,
-          false,
-          "decl_doc"
-        ],
-        [
-          731,
-          false,
-          "decl_doc"
-        ],
-        [
-          788,
-          false,
-          "decl_doc"
-        ],
-        [
-          905,
-          false,
-          "decl_doc"
-        ],
-        [
-          1115,
-          false,
-          "decl_doc"
-        ],
-        [
-          1147,
-          false,
-          "decl_doc"
-        ],
-        [
-          1298,
-          false,
-          "decl_doc"
-        ],
-        [
-          1463,
-          false,
-          "decl_doc"
-        ],
-        [
-          1498,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EvenInteriorCausalIntervals/Verify.lean": {
-      "code_sha256": "643fd9faa127b9adba181fbbaa458d01e9b2a9b5ebba5951d195ec90711a155f",
-      "code_lines": 35,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf",
-    "lakefile.toml": "62b24387b236a7a129ca370688f0809b389ad6cebc442c16ef62c09237fdeb53"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_neg",
-      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_minima_unique_ge8_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_pos",
-      "EvenInteriorCausalIntervals.Sanity.bdAction4_neg",
-      "EvenInteriorCausalIntervals.Sanity.isCausalSet_neg",
-      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_pos",
-      "EvenInteriorCausalIntervals.Sanity.intervalCount_neg",
-      "EvenInteriorCausalIntervals.Sanity.bdAction2_pos",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLayer_neg",
-      "EvenInteriorCausalIntervals.Sanity.four_layer_ties_iff_six_or_seven_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLayer_pos",
-      "EvenInteriorCausalIntervals.Sanity.bd2_and_bd4_action_minima_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneck_self_dual_iff_even_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.even_interior_n3_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.isCausalSet_pos",
-      "EvenInteriorCausalIntervals.Sanity.openIntervalCard_neg",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_pos",
-      "EvenInteriorCausalIntervals.Sanity.even_interior_causal_intervals_le_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.even_interior_unique_extremizer_ge8_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bdAction4_pos",
-      "EvenInteriorCausalIntervals.Sanity.intervalCount_pos",
-      "EvenInteriorCausalIntervals.Sanity.bdAction2_neg",
-      "EvenInteriorCausalIntervals.Sanity.n4_le_mantel_shift_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_pos",
-      "EvenInteriorCausalIntervals.Sanity.bottleneck_three_layer_sharp_all_n_nonvacuous",
-      "EvenInteriorCausalIntervals.Sanity.bottleneckLt_neg",
-      "EvenInteriorCausalIntervals.Sanity.fourLayerLt_neg"
-    ],
-    "nonvacuous_witnesses": 9,
-    "positive_tests": 9,
-    "negative_tests": 9,
-    "errors": []
   }
 }
