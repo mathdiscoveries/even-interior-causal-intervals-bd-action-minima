@@ -137,6 +137,14 @@
       "reader_sha256": "ca3a609769b8d115ec4a3c4090c58da52f551b676c810ab902a1d0b1a520c3a3",
       "reader_lines": 46,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "1e62b016512c5ea5b47ff4614eeb0a3baf8e6824a970da5a5cef0309efb3f9e0",
+      "source_lines": 247,
+      "reader_sha256": "5c23f5d83eb869afe35b94b17891b2151af7a26fda0b639fdec0693de14453ad",
+      "reader_lines": 247,
+      "summary": "standalone reader metadata export"
     }
   ]
 }
