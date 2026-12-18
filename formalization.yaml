@@ -77,7 +77,7 @@ sources:
     location: "https://arxiv.org/abs/1709.00064"
     relationship: background
     author_endorsement: n/a
-    note: "Class. Quantum Grav. 35 (2018), 024002. Path-integral suppression of Kleitman-Rothschild orders (full PDF checked)."
+    note: "Class. Quantum Grav. 35 (2018), 024002. Rigorous path-integral suppression of two-level orders, with preliminary Section 5 discussion of Kleitman-Rothschild orders (full PDF checked)."
   - title: "Path integral suppression of badly behaved causal sets"
     authors:
       - "Peter Carlip"
@@ -88,7 +88,7 @@ sources:
     location: "https://arxiv.org/abs/2209.00327"
     relationship: background
     author_endorsement: n/a
-    note: "Class. Quantum Grav. 40 (2023), 095004. Bilayer and multilayer suppression under the BD action (full PDF checked)."
+    note: "Class. Quantum Grav. 40 (2023), 095004. Bilayer and full-action Kleitman-Rothschild three-layer suppression under the BD action, extending Loomis-Carlip (2018) and earlier truncated-action analyses (full PDF checked)."
   - title: "A Tale of Two Actions: A Variational Principle for Two-Dimensional Causal Sets"
     authors:
       - "Luca Bombelli"
@@ -159,7 +159,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 11 Palomar Comparator specification sorry placeholders). Proves all 11 of 11 compared claims (11 of 11 main results, 11 of 11 abstract claims; 33 explicitly queried public declarations audited in Verify.lean, comprising the 9 Challenge definitions shared by Challenge.lean and Defs.lean, 11 compared theorems, and 13 public auxiliary declarations including Internal.causalAdj0 and Internal.causalAdj2) unconditionally in pure-kernel Lean 4."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 11 Palomar Comparator specification sorry placeholders). Proves all 11 of 11 compared theorems (8 of 8 main results and 3 of 3 supporting propositions, covering all 10 of 10 companion-paper abstract claims; 33 explicitly queried public declarations audited in Verify.lean, comprising the 9 Challenge definitions shared by Challenge.lean and Defs.lean, 11 compared theorems, and 13 public auxiliary declarations including Internal.causalAdj0 and Internal.causalAdj2) unconditionally in pure-kernel Lean 4."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -179,13 +179,13 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 11 of 11 compared theorems (11 of 11 main results, 11 of 11 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+  divergences: "All 11 of 11 compared theorems (8 of 8 main results, 3 of 3 supporting propositions, and 10 of 10 companion-paper abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via EvenInteriorCausalIntervals/Verify.lean and EvenInteriorCausalIntervals/Sanity.lean (33 explicitly queried public declarations in Verify.lean; 27 public Sanity theorems covering all 9 Challenge definitions shared by Challenge.lean and Defs.lean and all 9 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 11 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in EvenInteriorCausalIntervals/fidelity.json (shipped as a reader-exported manifest with source and exported digests tracked in READER_CHECKSUMS.json) maps all 11 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references, domain-model checks, and 22 footgun signoffs; its summary reports '11/11 compared claims exact in Lean (main 11/11, abstract 11/11); domain model checks over 9 Challenge definitions: exact 6, qualified 3, unstated_restriction 0, toy_model 0; 22 footgun signoffs; 0 blocking reds.', whereas the two auxiliary implementation helpers Internal.causalAdj0 and Internal.causalAdj2 in TwoColorInduction.lean are audited among the 13 auxiliary declarations in the 33 explicit Verify.lean axiom queries and lie outside the Challenge definition surface. No human mathematician has yet refereed the proof."
+  notes: "Checked via EvenInteriorCausalIntervals/Verify.lean and EvenInteriorCausalIntervals/Sanity.lean (33 explicitly queried public declarations in Verify.lean; 27 public Sanity theorems covering all 9 Challenge definitions shared by Challenge.lean and Defs.lean and all 9 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 11 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in EvenInteriorCausalIntervals/fidelity.json (shipped as a reader-exported manifest with source and exported digests tracked in READER_CHECKSUMS.json) maps all 11 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references, domain-model checks (exact 6, qualified 3, unstated_restriction 0, toy_model 0 over the 9 Challenge definitions), and 22 footgun signoffs, with 0 blocking reds; the companion paper classifies 8 of these 11 compared declarations as main results and 3 (even_interior_n3 and the two small necessity witnesses) as supporting propositions, covering all 10 of 10 abstract claims in Lean, whereas the two auxiliary implementation helpers Internal.causalAdj0 and Internal.causalAdj2 in TwoColorInduction.lean are audited among the 13 auxiliary declarations in the 33 explicit Verify.lean axiom queries and lie outside the Challenge definition surface. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "EvenInteriorCausalIntervals"
