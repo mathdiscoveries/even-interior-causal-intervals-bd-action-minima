@@ -32,9 +32,9 @@ sources:
   - title: "Sharp floor(n^2/4) + n - 3 Bound on Causal Intervals with Zero or Two Interior Elements (N_2 + N_4, n >= 3) and Global Minima of the 2D and 4D Benincasa-Dowker Actions"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima"
+    id: "https://doi.org/10.5281/zenodo.25378081"
     type: paper
-    location: "https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima"
+    location: "https://doi.org/10.5281/zenodo.25378081"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/even-interior-causal-intervals-bd-action-minima). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
