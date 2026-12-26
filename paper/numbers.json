@@ -1,0 +1,851 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "exhaustive_posets_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_posets_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_posets_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_iso_extremizers_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_iso_extremizers_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_iso_extremizers_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_iso_extremizers_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_iso_extremizers_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bottleneck_exact_n3_to_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "four_layer_family_n6_to_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "four_layer_shortfall_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "necessity_n2_chain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "necessity_n3_cycle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "naive_poset_deletion_increase",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bottleneck_self_dual_iff_even_n3_to_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "base_case_k8_arithmetic",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "compared_theorems",
+      "note": "input_param: compared pure-kernel Lean 4 theorems",
+      "raw": "11"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "base8_class_sq_bound": {
+      "auxiliary": false,
+      "key": "base8_class_sq_bound",
+      "note": "Bound 8^2 - 2 f(8) on sum |C_i|^2 at k = 8",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "base8_deg_sq_bound": {
+      "auxiliary": false,
+      "key": "base8_deg_sq_bound",
+      "note": "Triangle-free bound 8 f(8) on sum deg^2 at k = 8",
+      "ratio": null,
+      "raw": "168",
+      "tex": "168",
+      "word": "one hundred sixty-eight"
+    },
+    "base8_deg_sum": {
+      "auxiliary": false,
+      "key": "base8_deg_sum",
+      "note": "Degree sum 2 f(8) at k = 8",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "bn_n2_n10": {
+      "auxiliary": false,
+      "key": "bn_n2_n10",
+      "note": "Bottleneck N_2 at n = 10",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "bn_n2_n12": {
+      "auxiliary": false,
+      "key": "bn_n2_n12",
+      "note": "Bottleneck N_2 at n = 12",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "bn_n2_n16": {
+      "auxiliary": false,
+      "key": "bn_n2_n16",
+      "note": "Bottleneck N_2 at n = 16",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "bn_n2_n20": {
+      "auxiliary": false,
+      "key": "bn_n2_n20",
+      "note": "Bottleneck N_2 at n = 20",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "bn_n2_n3": {
+      "auxiliary": false,
+      "key": "bn_n2_n3",
+      "note": "Bottleneck N_2 at n = 3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bn_n2_n4": {
+      "auxiliary": false,
+      "key": "bn_n2_n4",
+      "note": "Bottleneck N_2 at n = 4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bn_n2_n5": {
+      "auxiliary": false,
+      "key": "bn_n2_n5",
+      "note": "Bottleneck N_2 at n = 5",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bn_n2_n6": {
+      "auxiliary": false,
+      "key": "bn_n2_n6",
+      "note": "Bottleneck N_2 at n = 6",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "bn_n2_n7": {
+      "auxiliary": false,
+      "key": "bn_n2_n7",
+      "note": "Bottleneck N_2 at n = 7",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "bn_n2_n8": {
+      "auxiliary": false,
+      "key": "bn_n2_n8",
+      "note": "Bottleneck N_2 at n = 8",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bn_n2_n9": {
+      "auxiliary": false,
+      "key": "bn_n2_n9",
+      "note": "Bottleneck N_2 at n = 9",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "bn_n4_n10": {
+      "auxiliary": false,
+      "key": "bn_n4_n10",
+      "note": "Bottleneck N_4 at n = 10",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "bn_n4_n12": {
+      "auxiliary": false,
+      "key": "bn_n4_n12",
+      "note": "Bottleneck N_4 at n = 12",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "bn_n4_n16": {
+      "auxiliary": false,
+      "key": "bn_n4_n16",
+      "note": "Bottleneck N_4 at n = 16",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "bn_n4_n20": {
+      "auxiliary": false,
+      "key": "bn_n4_n20",
+      "note": "Bottleneck N_4 at n = 20",
+      "ratio": null,
+      "raw": "81",
+      "tex": "81",
+      "word": "eighty-one"
+    },
+    "bn_n4_n3": {
+      "auxiliary": false,
+      "key": "bn_n4_n3",
+      "note": "Bottleneck N_4 at n = 3",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "bn_n4_n4": {
+      "auxiliary": false,
+      "key": "bn_n4_n4",
+      "note": "Bottleneck N_4 at n = 4",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bn_n4_n5": {
+      "auxiliary": false,
+      "key": "bn_n4_n5",
+      "note": "Bottleneck N_4 at n = 5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bn_n4_n6": {
+      "auxiliary": false,
+      "key": "bn_n4_n6",
+      "note": "Bottleneck N_4 at n = 6",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bn_n4_n7": {
+      "auxiliary": false,
+      "key": "bn_n4_n7",
+      "note": "Bottleneck N_4 at n = 7",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bn_n4_n8": {
+      "auxiliary": false,
+      "key": "bn_n4_n8",
+      "note": "Bottleneck N_4 at n = 8",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "bn_n4_n9": {
+      "auxiliary": false,
+      "key": "bn_n4_n9",
+      "note": "Bottleneck N_4 at n = 9",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bottleneck_checked_max_n": {
+      "auxiliary": false,
+      "key": "bottleneck_checked_max_n",
+      "note": "Maximum n verified for bottleneck exact equality",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "compared_theorems": {
+      "auxiliary": false,
+      "key": "compared_theorems",
+      "note": "input_param: compared pure-kernel Lean 4 theorems",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "ext_act_n3": {
+      "auxiliary": false,
+      "key": "ext_act_n3",
+      "note": "Labelled BD action minimizers at n = 3",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "ext_n24_n3": {
+      "auxiliary": false,
+      "key": "ext_n24_n3",
+      "note": "Labelled N_2+N_4 maximizers at n = 3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "ext_n4": {
+      "auxiliary": false,
+      "key": "ext_n4",
+      "note": "Labelled extremizers at n = 4 (unique unlabelled)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "ext_n5": {
+      "auxiliary": false,
+      "key": "ext_n5",
+      "note": "Labelled extremizers at n = 5 (dual pair)",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "labelled_posets_n3": {
+      "auxiliary": false,
+      "key": "labelled_posets_n3",
+      "note": "Labelled posets at n = 3",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "labelled_posets_n3_to_5": {
+      "auxiliary": false,
+      "key": "labelled_posets_n3_to_5",
+      "note": "Total labelled posets exhaustively checked for n = 3..5",
+      "ratio": null,
+      "raw": "4469",
+      "tex": "4469",
+      "word": "four thousand four hundred sixty-nine"
+    },
+    "labelled_posets_n4": {
+      "auxiliary": false,
+      "key": "labelled_posets_n4",
+      "note": "Labelled posets at n = 4",
+      "ratio": null,
+      "raw": "219",
+      "tex": "219",
+      "word": "two hundred nineteen"
+    },
+    "labelled_posets_n5": {
+      "auxiliary": false,
+      "key": "labelled_posets_n5",
+      "note": "Labelled posets at n = 5",
+      "ratio": null,
+      "raw": "4231",
+      "tex": "4231",
+      "word": "four thousand two hundred thirty-one"
+    },
+    "max_even_n10": {
+      "auxiliary": false,
+      "key": "max_even_n10",
+      "note": "Exact max N_2 + N_4 at n = 10",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "max_even_n12": {
+      "auxiliary": false,
+      "key": "max_even_n12",
+      "note": "Exact max N_2 + N_4 at n = 12",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "max_even_n16": {
+      "auxiliary": false,
+      "key": "max_even_n16",
+      "note": "Exact max N_2 + N_4 at n = 16",
+      "ratio": null,
+      "raw": "77",
+      "tex": "77",
+      "word": "seventy-seven"
+    },
+    "max_even_n20": {
+      "auxiliary": false,
+      "key": "max_even_n20",
+      "note": "Exact max N_2 + N_4 at n = 20",
+      "ratio": null,
+      "raw": "117",
+      "tex": "117",
+      "word": "one hundred seventeen"
+    },
+    "max_even_n3": {
+      "auxiliary": false,
+      "key": "max_even_n3",
+      "note": "Exact max N_2 + N_4 at n = 3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "max_even_n4": {
+      "auxiliary": false,
+      "key": "max_even_n4",
+      "note": "Exact max N_2 + N_4 at n = 4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "max_even_n5": {
+      "auxiliary": false,
+      "key": "max_even_n5",
+      "note": "Exact max N_2 + N_4 at n = 5",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "max_even_n6": {
+      "auxiliary": false,
+      "key": "max_even_n6",
+      "note": "Exact max N_2 + N_4 at n = 6",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "max_even_n7": {
+      "auxiliary": false,
+      "key": "max_even_n7",
+      "note": "Exact max N_2 + N_4 at n = 7",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "max_even_n8": {
+      "auxiliary": false,
+      "key": "max_even_n8",
+      "note": "Exact max N_2 + N_4 at n = 8",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "max_even_n9": {
+      "auxiliary": false,
+      "key": "max_even_n9",
+      "note": "Exact max N_2 + N_4 at n = 9",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "min_bd2_n10": {
+      "auxiliary": false,
+      "key": "min_bd2_n10",
+      "note": "Exact min S_BD^(2) at n = 10",
+      "ratio": null,
+      "raw": "-54",
+      "tex": "-54",
+      "word": "minus fifty-four"
+    },
+    "min_bd2_n12": {
+      "auxiliary": false,
+      "key": "min_bd2_n12",
+      "note": "Exact min S_BD^(2) at n = 12",
+      "ratio": null,
+      "raw": "-78",
+      "tex": "-78",
+      "word": "minus seventy-eight"
+    },
+    "min_bd2_n16": {
+      "auxiliary": false,
+      "key": "min_bd2_n16",
+      "note": "Exact min S_BD^(2) at n = 16",
+      "ratio": null,
+      "raw": "-138",
+      "tex": "-138",
+      "word": "minus one hundred thirty-eight"
+    },
+    "min_bd2_n20": {
+      "auxiliary": false,
+      "key": "min_bd2_n20",
+      "note": "Exact min S_BD^(2) at n = 20",
+      "ratio": null,
+      "raw": "-214",
+      "tex": "-214",
+      "word": "minus two hundred fourteen"
+    },
+    "min_bd2_n3": {
+      "auxiliary": false,
+      "key": "min_bd2_n3",
+      "note": "Exact min S_BD^(2) at n = 3",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "min_bd2_n4": {
+      "auxiliary": false,
+      "key": "min_bd2_n4",
+      "note": "Exact min S_BD^(2) at n = 4",
+      "ratio": null,
+      "raw": "-6",
+      "tex": "-6",
+      "word": "minus six"
+    },
+    "min_bd2_n5": {
+      "auxiliary": false,
+      "key": "min_bd2_n5",
+      "note": "Exact min S_BD^(2) at n = 5",
+      "ratio": null,
+      "raw": "-11",
+      "tex": "-11",
+      "word": "minus eleven"
+    },
+    "min_bd2_n6": {
+      "auxiliary": false,
+      "key": "min_bd2_n6",
+      "note": "Exact min S_BD^(2) at n = 6",
+      "ratio": null,
+      "raw": "-18",
+      "tex": "-18",
+      "word": "minus eighteen"
+    },
+    "min_bd2_n7": {
+      "auxiliary": false,
+      "key": "min_bd2_n7",
+      "note": "Exact min S_BD^(2) at n = 7",
+      "ratio": null,
+      "raw": "-25",
+      "tex": "-25",
+      "word": "minus twenty-five"
+    },
+    "min_bd2_n8": {
+      "auxiliary": false,
+      "key": "min_bd2_n8",
+      "note": "Exact min S_BD^(2) at n = 8",
+      "ratio": null,
+      "raw": "-34",
+      "tex": "-34",
+      "word": "minus thirty-four"
+    },
+    "min_bd2_n9": {
+      "auxiliary": false,
+      "key": "min_bd2_n9",
+      "note": "Exact min S_BD^(2) at n = 9",
+      "ratio": null,
+      "raw": "-43",
+      "tex": "-43",
+      "word": "minus forty-three"
+    },
+    "min_bd4_n10": {
+      "auxiliary": false,
+      "key": "min_bd4_n10",
+      "note": "Exact min S_BD^(4) at n = 10",
+      "ratio": null,
+      "raw": "-262",
+      "tex": "-262",
+      "word": "minus two hundred sixty-two"
+    },
+    "min_bd4_n12": {
+      "auxiliary": false,
+      "key": "min_bd4_n12",
+      "note": "Exact min S_BD^(4) at n = 12",
+      "ratio": null,
+      "raw": "-408",
+      "tex": "-408",
+      "word": "minus four hundred eight"
+    },
+    "min_bd4_n16": {
+      "auxiliary": false,
+      "key": "min_bd4_n16",
+      "note": "Exact min S_BD^(4) at n = 16",
+      "ratio": null,
+      "raw": "-796",
+      "tex": "-796",
+      "word": "minus seven hundred ninety-six"
+    },
+    "min_bd4_n20": {
+      "auxiliary": false,
+      "key": "min_bd4_n20",
+      "note": "Exact min S_BD^(4) at n = 20",
+      "ratio": null,
+      "raw": "-1312",
+      "tex": "-1312",
+      "word": "minus one thousand three hundred twelve"
+    },
+    "min_bd4_n3": {
+      "auxiliary": false,
+      "key": "min_bd4_n3",
+      "note": "Exact min S_BD^(4) at n = 3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "min_bd4_n4": {
+      "auxiliary": false,
+      "key": "min_bd4_n4",
+      "note": "Exact min S_BD^(4) at n = 4",
+      "ratio": null,
+      "raw": "-16",
+      "tex": "-16",
+      "word": "minus sixteen"
+    },
+    "min_bd4_n5": {
+      "auxiliary": false,
+      "key": "min_bd4_n5",
+      "note": "Exact min S_BD^(4) at n = 5",
+      "ratio": null,
+      "raw": "-33",
+      "tex": "-33",
+      "word": "minus thirty-three"
+    },
+    "min_bd4_n6": {
+      "auxiliary": false,
+      "key": "min_bd4_n6",
+      "note": "Exact min S_BD^(4) at n = 6",
+      "ratio": null,
+      "raw": "-66",
+      "tex": "-66",
+      "word": "minus sixty-six"
+    },
+    "min_bd4_n7": {
+      "auxiliary": false,
+      "key": "min_bd4_n7",
+      "note": "Exact min S_BD^(4) at n = 7",
+      "ratio": null,
+      "raw": "-99",
+      "tex": "-99",
+      "word": "minus ninety-nine"
+    },
+    "min_bd4_n8": {
+      "auxiliary": false,
+      "key": "min_bd4_n8",
+      "note": "Exact min S_BD^(4) at n = 8",
+      "ratio": null,
+      "raw": "-148",
+      "tex": "-148",
+      "word": "minus one hundred forty-eight"
+    },
+    "min_bd4_n9": {
+      "auxiliary": false,
+      "key": "min_bd4_n9",
+      "note": "Exact min S_BD^(4) at n = 9",
+      "ratio": null,
+      "raw": "-197",
+      "tex": "-197",
+      "word": "minus one hundred ninety-seven"
+    },
+    "nat_posets_n3_to_7": {
+      "auxiliary": false,
+      "key": "nat_posets_n3_to_7",
+      "note": "Total naturally labelled posets exhaustively checked for n = 3..7",
+      "ratio": null,
+      "raw": "101656",
+      "tex": "101{,}656",
+      "word": "one hundred one thousand six hundred fifty-six"
+    },
+    "nat_posets_n6": {
+      "auxiliary": false,
+      "key": "nat_posets_n6",
+      "note": "Naturally labelled posets at n = 6",
+      "ratio": null,
+      "raw": "4824",
+      "tex": "4824",
+      "word": "four thousand eight hundred twenty-four"
+    },
+    "nat_posets_n7": {
+      "auxiliary": false,
+      "key": "nat_posets_n7",
+      "note": "Naturally labelled posets at n = 7",
+      "ratio": null,
+      "raw": "96428",
+      "tex": "96{,}428",
+      "word": "ninety-six thousand four hundred twenty-eight"
+    },
+    "poset_del_after": {
+      "auxiliary": false,
+      "key": "poset_del_after",
+      "note": "N_2+N_4 on (3,2,3) after deleting middle vertex",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "poset_del_before": {
+      "auxiliary": false,
+      "key": "poset_del_before",
+      "note": "N_2+N_4 on (3,3,3) before vertex deletion",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "turan_k4_n10": {
+      "auxiliary": false,
+      "key": "turan_k4_n10",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 10",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "turan_k4_n12": {
+      "auxiliary": false,
+      "key": "turan_k4_n12",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 12",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "turan_k4_n16": {
+      "auxiliary": false,
+      "key": "turan_k4_n16",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 16",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "turan_k4_n20": {
+      "auxiliary": false,
+      "key": "turan_k4_n20",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 20",
+      "ratio": null,
+      "raw": "133",
+      "tex": "133",
+      "word": "one hundred thirty-three"
+    },
+    "turan_k4_n3": {
+      "auxiliary": false,
+      "key": "turan_k4_n3",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "turan_k4_n4": {
+      "auxiliary": false,
+      "key": "turan_k4_n4",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "turan_k4_n5": {
+      "auxiliary": false,
+      "key": "turan_k4_n5",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 5",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "turan_k4_n6": {
+      "auxiliary": false,
+      "key": "turan_k4_n6",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 6",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "turan_k4_n7": {
+      "auxiliary": false,
+      "key": "turan_k4_n7",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 7",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "turan_k4_n8": {
+      "auxiliary": false,
+      "key": "turan_k4_n8",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 8",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "turan_k4_n9": {
+      "auxiliary": false,
+      "key": "turan_k4_n9",
+      "note": "K_4-free Turan bound floor(n^2/3) at n = 9",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    }
+  }
+}
