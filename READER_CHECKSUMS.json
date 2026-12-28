@@ -1,7 +1,15 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
   "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "050c764055080af296cbd036a5210696afb9f767d18780937b3bc57db0498aa8",
+      "source_lines": 10,
+      "reader_sha256": "9e2a8b1113bb62b7740b8a1dc58d1a205d1068456a6207bfdd48aa94211c8eda",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
     {
       "path": "EvenInteriorCausalIntervals/fidelity.json",
       "source_sha256": "6f704301fce29bc7d1320c11f78c5f1e3a557985aba6f65aa8ecfa89b2cc3ec2",
@@ -20,26 +28,19 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "4e6763c84ce4c4191e51670f86a774797de4b8700b67774f6e5a38b6ce35e67a",
-      "source_lines": 46,
-      "reader_sha256": "898fad062948dbbe2adb74c4e9fbb4bca5da67d98d059aa0f6bb5a3848551778",
-      "reader_lines": 48,
+      "source_sha256": "e6370f4e6958f32cfffe15ce5f5fefbbe911a0160fa9d941b4f59d0708979fe1",
+      "source_lines": 49,
+      "reader_sha256": "d031d446456d79ccd86a2430b7fe64e4a4d23d25ffbb7ea9e61c185781deeeca",
+      "reader_lines": 51,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "4c1d9bca0fbdf79c95656a452c610af9a2e32630e9df5c0b4e0161586fb701f4",
-      "source_lines": 247,
-      "reader_sha256": "c52f7ea4719f2f43946b5d5514dc214325e0f545ab6e2b2b5e900a3df0c7e955",
-      "reader_lines": 247,
+      "source_sha256": "7ed8fad99b6a80586bbec47f517b5c6474a66e7a7323e60a958c54ad1f1a55d5",
+      "source_lines": 279,
+      "reader_sha256": "ac6c267845ca148d578a1941c87f45b7148058611be02b9d82c678c950054641",
+      "reader_lines": 279,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "050c764055080af296cbd036a5210696afb9f767d18780937b3bc57db0498aa8",
-      "source_lines": 10,
-      "reader_sha256": "9e2a8b1113bb62b7740b8a1dc58d1a205d1068456a6207bfdd48aa94211c8eda",
-      "reader_lines": 11
     }
   ]
 }

@@ -75,11 +75,6 @@
       "resource_type": "publication-preprint"
     },
     {
-      "identifier": "doi:10.5281/zenodo.25042708",
-      "relation": "references",
-      "resource_type": "publication-preprint"
-    },
-    {
       "identifier": "arXiv:2412.14036",
       "relation": "references",
       "resource_type": "publication-article"

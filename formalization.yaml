@@ -127,15 +127,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Sequential growth framework using BDG kernel (full TeX checked)."
-  - title: "A phase-sensitive failure of leading-entropy estimates for three-layer causal orders"
-    authors:
-      - "Z. He"
-    id: "doi:10.5281/zenodo.25042708"
-    type: paper
-    location: "https://doi.org/10.5281/zenodo.25042708"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Labelled 3-layer sum with 4D unsmeared BDG phase (full PDF checked)."
   - title: "Combinatorial interpretation of the coefficients of the causal set d'Alembertian"
     authors:
       - "Karen Yeats"
@@ -155,6 +146,47 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Trans. Amer. Math. Soc. 205 (1975), 205-220. Contextual background on asymptotic enumeration and three-layer dominance of finite partial orders (metadata checked, full text unread)."
+  - title: "Evidence for a Phase Transition in 2D Causal Set Quantum Gravity"
+    authors:
+      - "Sumati Surya"
+    id: "arXiv:1110.6244"
+    type: paper
+    location: "https://arxiv.org/abs/1110.6244"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Dimensionally Restricted Causal Set Quantum Gravity: Examples in Two and Three Dimensions"
+    authors:
+      - "William J. Cunningham"
+      - "Sumati Surya"
+    id: "arXiv:1908.11647"
+    type: paper
+    location: "https://arxiv.org/abs/1908.11647"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Entropy and the Link Action in the Causal Set Path-Sum"
+    authors:
+      - "Abhishek Mathur"
+      - "Anup Anand Singh"
+      - "Sumati Surya"
+    id: "arXiv:2009.07623"
+    type: paper
+    location: "https://arxiv.org/abs/2009.07623"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The Einstein-Hilbert Action for Entropically Dominant Causal Sets"
+    authors:
+      - "Peter Carlip"
+      - "Steve Carlip"
+      - "Sumati Surya"
+    id: "arXiv:2311.18238"
+    type: paper
+    location: "https://arxiv.org/abs/2311.18238"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
@@ -169,14 +201,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "All 11 of 11 compared theorems (8 of 8 companion-paper main results C01-C04 and C08-C11, 3 of 3 supporting propositions C05-C07, and 10 of 10 companion-paper abstract claims C01-C04 and C06-C11, omitting C05 even_interior_n3 from the abstract) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized claims. Distinct counting convention in EvenInteriorCausalIntervals/fidelity.json: that archived statement-fidelity manifest tracks full 11-of-11 Comparator coverage over all 11 standalone claim entries C01-C11 uniformly, setting is_main: true on every entry and reporting 'main 11/11, abstract 11/11' in scope.summary rather than distinguishing the companion paper's 8-main / 3-supporting / 10-abstract classification."
