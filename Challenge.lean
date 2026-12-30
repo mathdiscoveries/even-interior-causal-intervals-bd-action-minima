@@ -87,10 +87,7 @@ theorem bd2_and_bd4_action_minima
 
 /-- Universal sharpness for all `n ≥ 3`: an extremal 3-layer causal diamond bottleneck
 `(⌊(n - 2)/2⌋, 2, ⌈(n - 2)/2⌉)` is a valid causal set attaining exact equality in
-`N₂ + N₄`, `bdAction2`, and `bdAction4` simultaneously, with `N₄ = ⌊(n - 2)² / 4⌋`
-(not unique in general: for example, dual 3-layer orders `(1, 2, 2)` and `(2, 2, 1)` tie at
-`n = 5`, and complete 4-layer orders `(a, 2, 2, d)` with `a, d ≥ 1` attain all three bounds iff
-`n = 6` or `n = 7`; see `four_layer_ties_iff_six_or_seven`). -/
+`N₂ + N₄`, `bdAction2`, and `bdAction4` simultaneously, with `N₄ = ⌊(n - 2)² / 4⌋`. -/
 theorem bottleneck_three_layer_sharp_all_n (n : ℕ) (hn : 3 ≤ n) :
     IsCausalSet (bottleneckLt n) ∧
     intervalCount (bottleneckLt n) 0 + intervalCount (bottleneckLt n) 2 = n * n / 4 + n - 3 ∧
@@ -177,8 +174,7 @@ theorem bd2_and_bd4_minima_unique_ge8
   sorry
 
 /-- Exact self-duality characterization (`n ≥ 3`): `bottleneckLt n` is order-isomorphic
-to its own order dual iff `Even n` (giving 1 unlabelled isomorphism class for even `n ≥ 8`
-and 2 dual classes for odd `n ≥ 9`). -/
+to its own order dual iff `Even n`. -/
 theorem bottleneck_self_dual_iff_even (n : ℕ) (hn : 3 ≤ n) :
     (∃ e : Equiv.Perm (Fin n), ∀ x y, bottleneckLt n (e x) (e y) = bottleneckLt n y x) ↔
       Even n := by

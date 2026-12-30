@@ -1561,8 +1561,7 @@ theorem bd2_and_bd4_minima_unique_ge8
   exact even_interior_unique_extremizer_ge8 n hn lt hP hT_eq
 
 /-- **Exact self-duality characterization (`n ≥ 3`):**
-the 3-layer bottleneck `bottleneckLt n` is isomorphic to its own order dual iff `Even n`
-(yielding 1 unlabelled isomorphism class for even `n ≥ 8` and 2 dual classes for odd `n ≥ 9`). -/
+the 3-layer bottleneck `bottleneckLt n` is isomorphic to its own order dual iff `Even n`. -/
 theorem bottleneck_self_dual_iff_even (n : ℕ) (hn : 3 ≤ n) :
     (∃ e : Equiv.Perm (Fin n), ∀ x y, bottleneckLt n (e x) (e y) = bottleneckLt n y x) ↔
       Even n := by

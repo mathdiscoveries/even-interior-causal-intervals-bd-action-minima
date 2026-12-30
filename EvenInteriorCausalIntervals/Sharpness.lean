@@ -290,7 +290,7 @@ theorem bottleneck_three_layer_sharp_all_n (n : ℕ) (hn : 3 ≤ n) :
     have h2n : 2 ≤ n := by omega
     zify [h2n]; ring
 
-/-! ### Non-uniqueness at `n = 6, 7`: the complete 4-layer causal set `Q_{a,d}` -/
+/-! ### Complete 4-layer causal set `Q_{a,d}` and equality at `n = 6, 7` -/
 
 private lemma card_filter_fin_Ico (n lo hi : ℕ) (h : hi ≤ n) :
     (Finset.univ.filter fun i : Fin n => lo ≤ i.val ∧ i.val < hi).card = hi - lo := by
@@ -485,9 +485,7 @@ the complete 4-layer causal set `Q_{a,d}` with layer sizes `(a, 2, 2, d)` has `N
 `N₃ = 0`, `N₄ = 2(n - 4)`, `N₅ = 0`, `N₆ = a d`, so `N₂ + N₄ = 4n - 12`, `bdAction2 = 24 - 7n`
 and `bdAction4 = 132 - 33n`; within this complete 4-layer family with positive end layers,
 `Q_{a,d}` attains equality in the even-interior bound and both action minima simultaneously iff
-`n = 6` or `n = 7`. Since `N₆(Q_{a,d}) = a d ≥ 1` while every open interval of the bottleneck has
-at most 2 elements, these ties are not isomorphic to the bottleneck (other non-uniqueness also
-occurs outside this family, e.g., the dual 3-layer orders `(1, 2, 2)` and `(2, 2, 1)` at `n = 5`). -/
+`n = 6` or `n = 7`. -/
 theorem four_layer_ties_iff_six_or_seven (n a : ℕ) (ha : 1 ≤ a) (hd : a + 5 ≤ n) :
     IsCausalSet (fourLayerLt n a) ∧
     intervalCount (fourLayerLt n a) 0 = 2 * (n - 2) ∧
