@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp floor(n^2/4) + n - 3 Bound on Causal Intervals with Zero or Two Interior Elements (N_2 + N_4, n >= 3) and Global Minima of the 2D and 4D Benincasa-Dowker Actions"
+  name: "Sharp floor(n^2/4)+n-3 causal-interval bound and 2D/4D Benincasa-Dowker action minima"
   description: >-
     This Lean 4 + Mathlib formalization proves 11 theorems unconditionally in
     pure kernel: for every integer n >= 3 and every finite causal set P on Fin n,
@@ -29,7 +29,7 @@ classification:
   msc2020: ["06A07", "05C35", "83C27"]
 
 sources:
-  - title: "Sharp floor(n^2/4) + n - 3 Bound on Causal Intervals with Zero or Two Interior Elements (N_2 + N_4, n >= 3) and Global Minima of the 2D and 4D Benincasa-Dowker Actions"
+  - title: "Sharp floor(n^2/4)+n-3 causal-interval bound and 2D/4D Benincasa-Dowker action minima"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25378081"

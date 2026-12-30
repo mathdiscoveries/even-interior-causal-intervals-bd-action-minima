@@ -1,4 +1,4 @@
-# Sharp `⌊n²/4⌋ + n - 3` Bound on Causal Intervals with Zero or Two Interior Elements (`N₂ + N₄`, `n ≥ 3`) and Global Minima of the 2D and 4D Benincasa–Dowker Actions
+# Sharp floor(n^2/4)+n-3 causal-interval bound and 2D/4D Benincasa-Dowker action minima
 
 Standalone pure-kernel Lean 4 + Mathlib formalization (`EvenInteriorCausalIntervals`) proving all `11` of `11` compared theorems (`8` main results and `3` supporting propositions in the companion paper, covering all `10` of `10` companion-paper abstract claims) unconditionally with zero `sorry` outside `Challenge.lean`, zero `native_decide`, and standard axioms `[propext, Classical.choice, Quot.sound]` only.
 
